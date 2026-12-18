@@ -1,0 +1,18 @@
+node_modules
+main.js
+*.map
+
+# plugin settings (holds the API key) and the embedding cache
+data.json
+vector-cache.json
+
+__pycache__/
+*.pyc
+.cache/
+*.pt
+*.bin
+*.safetensors
+
+.DS_Store
+.vscode
+.idea

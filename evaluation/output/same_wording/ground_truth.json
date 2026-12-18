@@ -1,0 +1,4074 @@
+{
+  "graph_params": {
+    "seed": 42,
+    "p_in": 0.15,
+    "p_out": 0.0,
+    "n_communities": 6,
+    "community_sizes": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "resource_fraction": 0.3
+  },
+  "community_topics": {
+    "0": "Machine learning",
+    "1": "Systems / programming",
+    "2": "Philosophy / ideas",
+    "3": "Literature / film",
+    "4": "Climbing",
+    "5": "Personal / journaling"
+  },
+  "scoring_policy": {
+    "scored": [
+      "intra"
+    ],
+    "not_scored": {
+      "moc_hub": "every note links to its topic's overview note (MOC); MOCs are never in a relevant set and are removed from every candidate list"
+    }
+  },
+  "edge_list": [
+    {
+      "source": 0,
+      "target": 2,
+      "edge_type": "intra",
+      "concept_id": "0-t1-05"
+    },
+    {
+      "source": 0,
+      "target": 8,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 0,
+      "target": 10,
+      "edge_type": "intra",
+      "concept_id": "0-24"
+    },
+    {
+      "source": 0,
+      "target": 13,
+      "edge_type": "intra",
+      "concept_id": "0-25"
+    },
+    {
+      "source": 1,
+      "target": 2,
+      "edge_type": "intra",
+      "concept_id": "0-11"
+    },
+    {
+      "source": 1,
+      "target": 8,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 1,
+      "target": 9,
+      "edge_type": "intra",
+      "concept_id": "0-22"
+    },
+    {
+      "source": 1,
+      "target": 10,
+      "edge_type": "intra",
+      "concept_id": "0-10"
+    },
+    {
+      "source": 2,
+      "target": 7,
+      "edge_type": "intra",
+      "concept_id": "0-t1-06"
+    },
+    {
+      "source": 2,
+      "target": 8,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 2,
+      "target": 10,
+      "edge_type": "intra",
+      "concept_id": "0-t1-15"
+    },
+    {
+      "source": 2,
+      "target": 12,
+      "edge_type": "intra",
+      "concept_id": "0-13"
+    },
+    {
+      "source": 3,
+      "target": 8,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 3,
+      "target": 17,
+      "edge_type": "intra",
+      "concept_id": "0-04"
+    },
+    {
+      "source": 4,
+      "target": 8,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 5,
+      "target": 8,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 5,
+      "target": 9,
+      "edge_type": "intra",
+      "concept_id": "0-t1-11"
+    },
+    {
+      "source": 5,
+      "target": 10,
+      "edge_type": "intra",
+      "concept_id": "0-05"
+    },
+    {
+      "source": 5,
+      "target": 11,
+      "edge_type": "intra",
+      "concept_id": "0-t3-01"
+    },
+    {
+      "source": 5,
+      "target": 15,
+      "edge_type": "intra",
+      "concept_id": "0-t1-02"
+    },
+    {
+      "source": 6,
+      "target": 8,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 6,
+      "target": 14,
+      "edge_type": "intra",
+      "concept_id": "0-12"
+    },
+    {
+      "source": 7,
+      "target": 8,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 9,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 10,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 11,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 12,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 13,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 14,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 15,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 16,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 17,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 18,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 8,
+      "target": 19,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 9,
+      "target": 11,
+      "edge_type": "intra",
+      "concept_id": "0-t1-09"
+    },
+    {
+      "source": 9,
+      "target": 14,
+      "edge_type": "intra",
+      "concept_id": "0-t1-04"
+    },
+    {
+      "source": 11,
+      "target": 12,
+      "edge_type": "intra",
+      "concept_id": "0-t2-03"
+    },
+    {
+      "source": 11,
+      "target": 18,
+      "edge_type": "intra",
+      "concept_id": "0-19"
+    },
+    {
+      "source": 12,
+      "target": 16,
+      "edge_type": "intra",
+      "concept_id": "0-t1-07"
+    },
+    {
+      "source": 13,
+      "target": 14,
+      "edge_type": "intra",
+      "concept_id": "0-t3-04"
+    },
+    {
+      "source": 14,
+      "target": 16,
+      "edge_type": "intra",
+      "concept_id": "0-t1-08"
+    },
+    {
+      "source": 15,
+      "target": 19,
+      "edge_type": "intra",
+      "concept_id": "0-t1-12"
+    },
+    {
+      "source": 20,
+      "target": 27,
+      "edge_type": "intra",
+      "concept_id": "1-21"
+    },
+    {
+      "source": 20,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 21,
+      "target": 36,
+      "edge_type": "intra",
+      "concept_id": "1-11"
+    },
+    {
+      "source": 21,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 22,
+      "target": 25,
+      "edge_type": "intra",
+      "concept_id": "1-08"
+    },
+    {
+      "source": 22,
+      "target": 30,
+      "edge_type": "intra",
+      "concept_id": "1-06"
+    },
+    {
+      "source": 22,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 23,
+      "target": 31,
+      "edge_type": "intra",
+      "concept_id": "1-09"
+    },
+    {
+      "source": 23,
+      "target": 35,
+      "edge_type": "intra",
+      "concept_id": "1-27"
+    },
+    {
+      "source": 23,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 24,
+      "target": 33,
+      "edge_type": "intra",
+      "concept_id": "1-05"
+    },
+    {
+      "source": 24,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 24,
+      "target": 38,
+      "edge_type": "intra",
+      "concept_id": "1-t1-03"
+    },
+    {
+      "source": 24,
+      "target": 39,
+      "edge_type": "intra",
+      "concept_id": "1-18"
+    },
+    {
+      "source": 25,
+      "target": 26,
+      "edge_type": "intra",
+      "concept_id": "1-28"
+    },
+    {
+      "source": 25,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 26,
+      "target": 27,
+      "edge_type": "intra",
+      "concept_id": "1-07"
+    },
+    {
+      "source": 26,
+      "target": 34,
+      "edge_type": "intra",
+      "concept_id": "1-24"
+    },
+    {
+      "source": 26,
+      "target": 35,
+      "edge_type": "intra",
+      "concept_id": "1-02"
+    },
+    {
+      "source": 26,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 27,
+      "target": 29,
+      "edge_type": "intra",
+      "concept_id": "1-t1-02"
+    },
+    {
+      "source": 27,
+      "target": 30,
+      "edge_type": "intra",
+      "concept_id": "1-t1-05"
+    },
+    {
+      "source": 27,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 27,
+      "target": 38,
+      "edge_type": "intra",
+      "concept_id": "1-13"
+    },
+    {
+      "source": 28,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 28,
+      "target": 38,
+      "edge_type": "intra",
+      "concept_id": "1-29"
+    },
+    {
+      "source": 29,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 30,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 31,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 32,
+      "target": 33,
+      "edge_type": "intra",
+      "concept_id": "1-t1-01"
+    },
+    {
+      "source": 32,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 32,
+      "target": 38,
+      "edge_type": "intra",
+      "concept_id": "1-t1-04"
+    },
+    {
+      "source": 33,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 34,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 35,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 36,
+      "target": 37,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 37,
+      "target": 38,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 37,
+      "target": 39,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 40,
+      "target": 45,
+      "edge_type": "intra",
+      "concept_id": "2-23"
+    },
+    {
+      "source": 40,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 40,
+      "target": 53,
+      "edge_type": "intra",
+      "concept_id": "2-t1-05"
+    },
+    {
+      "source": 41,
+      "target": 47,
+      "edge_type": "intra",
+      "concept_id": "2-14"
+    },
+    {
+      "source": 41,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 41,
+      "target": 56,
+      "edge_type": "intra",
+      "concept_id": "2-07"
+    },
+    {
+      "source": 42,
+      "target": 43,
+      "edge_type": "intra",
+      "concept_id": "2-21"
+    },
+    {
+      "source": 42,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 42,
+      "target": 54,
+      "edge_type": "intra",
+      "concept_id": "2-24"
+    },
+    {
+      "source": 42,
+      "target": 59,
+      "edge_type": "intra",
+      "concept_id": "2-18"
+    },
+    {
+      "source": 43,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 44,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 44,
+      "target": 53,
+      "edge_type": "intra",
+      "concept_id": "2-16"
+    },
+    {
+      "source": 44,
+      "target": 58,
+      "edge_type": "intra",
+      "concept_id": "2-09"
+    },
+    {
+      "source": 45,
+      "target": 48,
+      "edge_type": "intra",
+      "concept_id": "2-15"
+    },
+    {
+      "source": 45,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 46,
+      "target": 47,
+      "edge_type": "intra",
+      "concept_id": "2-03"
+    },
+    {
+      "source": 46,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 46,
+      "target": 59,
+      "edge_type": "intra",
+      "concept_id": "2-20"
+    },
+    {
+      "source": 47,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 47,
+      "target": 53,
+      "edge_type": "intra",
+      "concept_id": "2-05"
+    },
+    {
+      "source": 47,
+      "target": 55,
+      "edge_type": "intra",
+      "concept_id": "2-22"
+    },
+    {
+      "source": 47,
+      "target": 58,
+      "edge_type": "intra",
+      "concept_id": "2-02"
+    },
+    {
+      "source": 48,
+      "target": 49,
+      "edge_type": "intra",
+      "concept_id": "2-t1-02"
+    },
+    {
+      "source": 48,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 49,
+      "target": 50,
+      "edge_type": "intra",
+      "concept_id": "2-11"
+    },
+    {
+      "source": 49,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 50,
+      "target": 51,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 50,
+      "target": 52,
+      "edge_type": "intra",
+      "concept_id": "2-25"
+    },
+    {
+      "source": 50,
+      "target": 54,
+      "edge_type": "intra",
+      "concept_id": "2-t1-01"
+    },
+    {
+      "source": 51,
+      "target": 52,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 51,
+      "target": 53,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 51,
+      "target": 54,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 51,
+      "target": 55,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 51,
+      "target": 56,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 51,
+      "target": 57,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 51,
+      "target": 58,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 51,
+      "target": 59,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 52,
+      "target": 58,
+      "edge_type": "intra",
+      "concept_id": "2-29"
+    },
+    {
+      "source": 53,
+      "target": 55,
+      "edge_type": "intra",
+      "concept_id": "2-17"
+    },
+    {
+      "source": 53,
+      "target": 59,
+      "edge_type": "intra",
+      "concept_id": "2-06"
+    },
+    {
+      "source": 56,
+      "target": 57,
+      "edge_type": "intra",
+      "concept_id": "2-26"
+    },
+    {
+      "source": 60,
+      "target": 65,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 60,
+      "target": 71,
+      "edge_type": "intra",
+      "concept_id": "3-18"
+    },
+    {
+      "source": 60,
+      "target": 77,
+      "edge_type": "intra",
+      "concept_id": "3-08"
+    },
+    {
+      "source": 61,
+      "target": 65,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 61,
+      "target": 68,
+      "edge_type": "intra",
+      "concept_id": "3-15"
+    },
+    {
+      "source": 61,
+      "target": 70,
+      "edge_type": "intra",
+      "concept_id": "3-21"
+    },
+    {
+      "source": 61,
+      "target": 78,
+      "edge_type": "intra",
+      "concept_id": "3-t1-01"
+    },
+    {
+      "source": 62,
+      "target": 65,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 62,
+      "target": 74,
+      "edge_type": "intra",
+      "concept_id": "3-25"
+    },
+    {
+      "source": 62,
+      "target": 76,
+      "edge_type": "intra",
+      "concept_id": "3-06"
+    },
+    {
+      "source": 63,
+      "target": 65,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 63,
+      "target": 70,
+      "edge_type": "intra",
+      "concept_id": "3-16"
+    },
+    {
+      "source": 63,
+      "target": 74,
+      "edge_type": "intra",
+      "concept_id": "3-t1-04"
+    },
+    {
+      "source": 64,
+      "target": 65,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 64,
+      "target": 73,
+      "edge_type": "intra",
+      "concept_id": "3-20"
+    },
+    {
+      "source": 64,
+      "target": 78,
+      "edge_type": "intra",
+      "concept_id": "3-07"
+    },
+    {
+      "source": 65,
+      "target": 66,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 67,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 68,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 69,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 70,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 71,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 72,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 73,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 74,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 75,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 76,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 77,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 78,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 65,
+      "target": 79,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 66,
+      "target": 78,
+      "edge_type": "intra",
+      "concept_id": "3-22"
+    },
+    {
+      "source": 66,
+      "target": 79,
+      "edge_type": "intra",
+      "concept_id": "3-t1-10"
+    },
+    {
+      "source": 68,
+      "target": 75,
+      "edge_type": "intra",
+      "concept_id": "3-13"
+    },
+    {
+      "source": 69,
+      "target": 71,
+      "edge_type": "intra",
+      "concept_id": "3-14"
+    },
+    {
+      "source": 69,
+      "target": 77,
+      "edge_type": "intra",
+      "concept_id": "3-t1-07"
+    },
+    {
+      "source": 69,
+      "target": 78,
+      "edge_type": "intra",
+      "concept_id": "3-05"
+    },
+    {
+      "source": 70,
+      "target": 73,
+      "edge_type": "intra",
+      "concept_id": "3-t1-02"
+    },
+    {
+      "source": 71,
+      "target": 73,
+      "edge_type": "intra",
+      "concept_id": "3-02"
+    },
+    {
+      "source": 72,
+      "target": 75,
+      "edge_type": "intra",
+      "concept_id": "3-23"
+    },
+    {
+      "source": 80,
+      "target": 85,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 80,
+      "target": 92,
+      "edge_type": "intra",
+      "concept_id": "4-09"
+    },
+    {
+      "source": 80,
+      "target": 96,
+      "edge_type": "intra",
+      "concept_id": "4-27"
+    },
+    {
+      "source": 81,
+      "target": 85,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 82,
+      "target": 85,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 82,
+      "target": 87,
+      "edge_type": "intra",
+      "concept_id": "4-14"
+    },
+    {
+      "source": 82,
+      "target": 99,
+      "edge_type": "intra",
+      "concept_id": "4-30"
+    },
+    {
+      "source": 83,
+      "target": 85,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 83,
+      "target": 92,
+      "edge_type": "intra",
+      "concept_id": "4-t1-02"
+    },
+    {
+      "source": 84,
+      "target": 85,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 86,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 87,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 88,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 89,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 90,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 91,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 92,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 93,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 94,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 95,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 96,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 97,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 98,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 85,
+      "target": 99,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 86,
+      "target": 88,
+      "edge_type": "intra",
+      "concept_id": "4-28"
+    },
+    {
+      "source": 86,
+      "target": 92,
+      "edge_type": "intra",
+      "concept_id": "4-04"
+    },
+    {
+      "source": 86,
+      "target": 97,
+      "edge_type": "intra",
+      "concept_id": "4-16"
+    },
+    {
+      "source": 87,
+      "target": 90,
+      "edge_type": "intra",
+      "concept_id": "4-23"
+    },
+    {
+      "source": 87,
+      "target": 94,
+      "edge_type": "intra",
+      "concept_id": "4-06"
+    },
+    {
+      "source": 89,
+      "target": 99,
+      "edge_type": "intra",
+      "concept_id": "4-08"
+    },
+    {
+      "source": 92,
+      "target": 96,
+      "edge_type": "intra",
+      "concept_id": "4-07"
+    },
+    {
+      "source": 93,
+      "target": 94,
+      "edge_type": "intra",
+      "concept_id": "4-20"
+    },
+    {
+      "source": 95,
+      "target": 97,
+      "edge_type": "intra",
+      "concept_id": "4-13"
+    },
+    {
+      "source": 95,
+      "target": 99,
+      "edge_type": "intra",
+      "concept_id": "4-12"
+    },
+    {
+      "source": 100,
+      "target": 102,
+      "edge_type": "intra",
+      "concept_id": "5-t4-03"
+    },
+    {
+      "source": 100,
+      "target": 104,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 100,
+      "target": 110,
+      "edge_type": "intra",
+      "concept_id": "5-10"
+    },
+    {
+      "source": 100,
+      "target": 112,
+      "edge_type": "intra",
+      "concept_id": "5-19"
+    },
+    {
+      "source": 100,
+      "target": 117,
+      "edge_type": "intra",
+      "concept_id": "5-t5-03"
+    },
+    {
+      "source": 101,
+      "target": 104,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 101,
+      "target": 108,
+      "edge_type": "intra",
+      "concept_id": "5-03"
+    },
+    {
+      "source": 101,
+      "target": 110,
+      "edge_type": "intra",
+      "concept_id": "5-07"
+    },
+    {
+      "source": 101,
+      "target": 119,
+      "edge_type": "intra",
+      "concept_id": "5-12"
+    },
+    {
+      "source": 102,
+      "target": 104,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 102,
+      "target": 106,
+      "edge_type": "intra",
+      "concept_id": "5-13"
+    },
+    {
+      "source": 102,
+      "target": 111,
+      "edge_type": "intra",
+      "concept_id": "5-21"
+    },
+    {
+      "source": 102,
+      "target": 118,
+      "edge_type": "intra",
+      "concept_id": "5-t1-06"
+    },
+    {
+      "source": 103,
+      "target": 104,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 103,
+      "target": 108,
+      "edge_type": "intra",
+      "concept_id": "5-t1-09"
+    },
+    {
+      "source": 103,
+      "target": 111,
+      "edge_type": "intra",
+      "concept_id": "5-t1-02"
+    },
+    {
+      "source": 103,
+      "target": 113,
+      "edge_type": "intra",
+      "concept_id": "5-06"
+    },
+    {
+      "source": 103,
+      "target": 119,
+      "edge_type": "intra",
+      "concept_id": "5-15"
+    },
+    {
+      "source": 104,
+      "target": 105,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 106,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 107,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 108,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 109,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 110,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 111,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 112,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 113,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 114,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 115,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 116,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 117,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 118,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 104,
+      "target": 119,
+      "edge_type": "moc_hub"
+    },
+    {
+      "source": 105,
+      "target": 112,
+      "edge_type": "intra",
+      "concept_id": "5-t5-05"
+    },
+    {
+      "source": 105,
+      "target": 115,
+      "edge_type": "intra",
+      "concept_id": "5-t1-10"
+    },
+    {
+      "source": 106,
+      "target": 108,
+      "edge_type": "intra",
+      "concept_id": "5-08"
+    },
+    {
+      "source": 106,
+      "target": 114,
+      "edge_type": "intra",
+      "concept_id": "5-t5-02"
+    },
+    {
+      "source": 106,
+      "target": 115,
+      "edge_type": "intra",
+      "concept_id": "5-11"
+    },
+    {
+      "source": 106,
+      "target": 117,
+      "edge_type": "intra",
+      "concept_id": "5-24"
+    },
+    {
+      "source": 107,
+      "target": 114,
+      "edge_type": "intra",
+      "concept_id": "5-18"
+    },
+    {
+      "source": 108,
+      "target": 115,
+      "edge_type": "intra",
+      "concept_id": "5-16"
+    },
+    {
+      "source": 109,
+      "target": 111,
+      "edge_type": "intra",
+      "concept_id": "5-09"
+    },
+    {
+      "source": 109,
+      "target": 113,
+      "edge_type": "intra",
+      "concept_id": "5-t1-04"
+    },
+    {
+      "source": 109,
+      "target": 114,
+      "edge_type": "intra",
+      "concept_id": "5-04"
+    },
+    {
+      "source": 110,
+      "target": 112,
+      "edge_type": "intra",
+      "concept_id": "5-01"
+    },
+    {
+      "source": 111,
+      "target": 117,
+      "edge_type": "intra",
+      "concept_id": "5-t4-04"
+    },
+    {
+      "source": 113,
+      "target": 115,
+      "edge_type": "intra",
+      "concept_id": "5-14"
+    },
+    {
+      "source": 114,
+      "target": 118,
+      "edge_type": "intra",
+      "concept_id": "5-t1-07"
+    },
+    {
+      "source": 115,
+      "target": 118,
+      "edge_type": "intra",
+      "concept_id": "5-02"
+    },
+    {
+      "source": 116,
+      "target": 117,
+      "edge_type": "intra",
+      "concept_id": "5-20"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": 0,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Gradient Descent and Loss Landscapes",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        2,
+        8,
+        10,
+        13
+      ],
+      "body": "Gradient Descent navigates the complex terrain of loss landscapes by iteratively adjusting model parameters in the direction of steepest descent, but this journey is not always straightforward\u2014deep valleys, plateaus, and sharp ridges can mislead or stall the process. Incorporating probabilistic weight constraints and Bayesian parameter learning introduces a layer of uncertainty quantification into the optimization, allowing the model to not just find good weights but to estimate confidence in them, which can help in avoiding overfitting and making more robust predictions. At the same time, techniques like input perturbation and label smoothing inject randomness into the training process, effectively softening the learning signal and making the model more resilient to noise\u2014this kind of stochastic augmentation mirrors the idea of zeroth-order methods, where updates are derived not from gradients but through direct exploration of the parameter space, using trial and error to find better solutions without relying on derivative information."
+    },
+    {
+      "node_id": 1,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Convolutional Neural Networks for Vision",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        2,
+        8,
+        9,
+        10
+      ],
+      "body": "Understanding the performance of convolutional neural networks for vision involves recognizing the balance between high bias and high variance, as error decomposition reveals whether a model is underfitting due to being too simple or overfitting due to excessive memorization. The design of such networks hinges on layer count and neuron count per layer\u2014balancing depth scaling with width scaling to control capacity and avoid both inadequate learning and excessive complexity. Techniques like stochastic neuron omission, or dropout, introduce randomness during training by temporarily removing elements, thereby making the model more robust and preventing overfitting through activation masking and dropout rate tuning. These strategies collectively help in breaking down error sources while ensuring that increasing network depth and expanding layer size are done in a way that maintains generalization and avoids the pitfalls of overly simplistic or overly complex architectures."
+    },
+    {
+      "node_id": 2,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Overfitting and Regularization Techniques",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 6,
+      "neighbors": [
+        0,
+        1,
+        7,
+        8,
+        10,
+        12
+      ],
+      "body": "Overfitting remains a critical challenge in training deep neural networks, often exacerbated by excessive layer count and neuron count per layer, which amplify model capacity control and can lead to poor generalization gap between training and testing phases. Regularization techniques aim to balance complexity and simplicity by carefully managing depth scaling and width scaling, ensuring that increasing network depth or expanding layer size does not compromise the model's ability to generalize. Nonlinear stacking through layer composition and composite transformations plays a key role in enabling effective learning, but careful attention must be given to non-linearity choice, such as ReLU variants or sigmoid alternatives, to avoid activation saturation and ensure proper gradient flow. Techniques like zeroth-order methods further aid in optimization by allowing direct search algorithms and sampling-based optimisation that do not rely on gradients, helping navigate complex loss landscapes while maintaining model generalization."
+    },
+    {
+      "node_id": 3,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Support Vector Machines in Practice",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        8,
+        17
+      ],
+      "body": "In practice, Support Vector Machines (SVMs) often benefit from the use of approximate models and surrogate functions to manage computational complexity, especially when dealing with large datasets or high-dimensional feature spaces. Techniques such as response surface methods and surface fitting techniques are employed to create proxy representations that stand in for more computationally expensive models. These approximations facilitate model-based search and guided exploration, enabling efficient parameter tuning and hyperparameter optimization. By leveraging approximation-driven optimisation, practitioners can achieve near-optimal SVM configurations with reduced computational overhead. This approach not only accelerates training but also enhances the scalability of SVMs in real-world applications, making them more viable for complex machine learning tasks."
+    },
+    {
+      "node_id": 4,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Decision Trees and Random Forests",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 1,
+      "neighbors": [
+        8
+      ],
+      "body": "I've been thinking a lot lately about how decision trees can be both simple and surprisingly powerful, yet prone to overfitting if not handled carefully. When I first started working with them, I was struck by how intuitive they are\u2014splitting data based on feature values feels almost like human reasoning. But then came random forests, which introduced the idea of averaging many trees to reduce variance. It's fascinating how combining so many weak learners can lead to such strong performance. Still, I find myself wondering how much of that success is due to the ensemble method versus the inherent robustness of the tree structure itself. There's a lot more to explore here."
+    },
+    {
+      "node_id": 5,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Backpropagation Through Recurrent Networks",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        8,
+        9,
+        10,
+        11,
+        15
+      ],
+      "body": "When thinking about backpropagation through recurrent networks, I find myself drawn to the interplay between optimization strategies and architectural design\u2014how the curvature of the loss surface, estimated through Hessian approximation or Newton-Raphson methods, can guide more informed steps during training, especially when dealing with the complex, looping signals inherent in recurrent structures. This brings to mind how residual blocks, with their identity mappings and skip connections, might help alleviate some of the vanishing gradient issues by creating shortcuts that allow gradients to flow more directly through time. Yet even with these architectural aids, there's a persistent tension between different optimization goals, which makes me think about multi-objective approaches\u2014like Pareto front analysis or weighted sum methods\u2014that could be used to balance trade-offs in training objectives. Meanwhile, the importance of holdout set evaluation reminds me that no matter how well we optimize or design, we must always check our progress on data kept separate from the learning process, ensuring that our model's performance is genuinely reflective of its real-world utility."
+    },
+    {
+      "node_id": 6,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Cross Validation and Model Selection",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        8,
+        14
+      ],
+      "body": "In thinking through cross validation and model selection, I find myself reflecting on how the structure of a model influences its learning capacity and generalization. The idea of residual blocks, with their identity mappings and shortcuts, offers a compelling analogy for the iterative process of evaluating and refining models. Just as bypass connections allow information to loop back and be reused, cross validation provides a way to revisit and reassess model performance across different subsets of data. This looping of information through feature reuse and direct signal pathways mirrors the way we refine our choices during model selection\u2014jumping over layers of assumptions to test hypotheses directly, ensuring that earlier insights aren't lost but are instead fed forward into more informed decisions."
+    },
+    {
+      "node_id": 7,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Feature Engineering for Tabular Data",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        2,
+        8
+      ],
+      "body": "Feature engineering for tabular data is a critical step in building effective machine learning models, as it involves transforming raw data into meaningful representations that capture underlying patterns. A key challenge in this process is ensuring that the engineered features contribute to model generalization\u2014the model's ability to handle unseen data. If feature transformations are overly tailored to the training set, they may fail to capture the broader variability present in real-world scenarios, leading to a performance divergence between training and testing phases. This mismatch, often referred to as the generalization gap or test-train discrepancy, highlights the importance of creating features that are both expressive and robust. Effective feature engineering must balance complexity with adaptability, ensuring that models not only perform well on available data but also maintain their predictive power when deployed in new contexts."
+    },
+    {
+      "node_id": 8,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Mapping the Field of Machine Learning",
+      "role_type": "MOC",
+      "is_moc": true,
+      "degree": 19,
+      "neighbors": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "body": "Machine learning is a branch of artificial intelligence focused on developing algorithms that enable computers to learn from and make decisions based on data. It encompasses a range of techniques, from simple linear regression to complex neural networks, all aimed at identifying patterns, making predictions, and improving performance over time without being explicitly programmed. Key themes include supervised learning, where models are trained on labeled data; unsupervised learning, which finds hidden structures in unlabeled data; and reinforcement learning, where agents learn by interacting with an environment. These approaches are interconnected, often blending to solve real-world problems in areas such as image recognition, natural language processing, and autonomous systems, highlighting the field's dynamic and interdisciplinary nature."
+    },
+    {
+      "node_id": 9,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Transfer Learning in Vision Models",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        1,
+        5,
+        8,
+        11,
+        14
+      ],
+      "body": "Exploring transfer learning in vision models has led me to consider how introducing randomness during training might enhance both model robustness and interpretability. Techniques like stochastic neuron omission or activation masking, where certain nodes are temporarily deactivated, not only help prevent overfitting but also encourage the model to explore alternative pathways through the network\u2014akin to simulated annealing or randomised restarts\u2014thereby improving its ability to generalize across tasks. This kind of structured randomness might also contribute to better model interpretability by forcing the network to rely on more salient features, making its decision-making process clearer. Residual blocks, with their identity mappings and skip connections, provide a stable framework within which such perturbations can occur, allowing deeper networks to maintain transparency while still benefiting from the exploratory noise introduced during training."
+    },
+    {
+      "node_id": 10,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Hyperparameter Tuning with Grid Search",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        0,
+        1,
+        2,
+        5,
+        8
+      ],
+      "body": "Hyperparameter tuning with grid search involves systematically exploring a predefined set of hyperparameter values to find the combination that optimizes model performance. This process can be enriched by incorporating multi-objective optimization techniques, where trade-off analysis and dominance criteria help navigate the Pareto front of competing objectives, such as accuracy and computational efficiency. These methods often rely on evolutionary or weighted sum approaches to balance multiple targets, leading to ranked solution sets that reflect different priorities. Additionally, error decomposition reveals how hyperparameter choices affect model behavior, highlighting issues like high bias or variance, and guiding adjustments to avoid underfitting or overfitting. Meanwhile, probabilistic frameworks introduce prior distribution imposition and uncertainty quantification, allowing for Bayesian parameter learning that infuses assumptions into the search process, improving robustness. By integrating nonlinear stacking and layer composition strategies, hyperparameter tuning can also benefit from composite transformations that build complex models through sequential nonlinear blocks, enhancing the overall capacity of the system while maintaining control over complexity through careful selection and prioritization."
+    },
+    {
+      "node_id": 11,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Ensemble Methods and Boosting Algorithms",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        5,
+        8,
+        9,
+        12,
+        18
+      ],
+      "body": "Ensemble methods and boosting algorithms enhance predictive performance by combining multiple models, often leading to more robust and generalizable outcomes. These techniques benefit from the use of invariant representations\u2014features that are stable across variations, resilient to changes, and unaffected by transformations\u2014allowing models to capture generalizable patterns that remain consistent across different contexts. At the same time, model interpretability becomes a critical concern, as understanding how a model arrives at its decisions, through methods like feature attribution or explanation techniques, ensures transparency in the ensemble\u2019s behavior. The robustness of these models is further reinforced by their input perturbation robustness, as they maintain stability under small variations or noise in the data, ensuring reliable performance even when inputs are slightly altered. Finally, proper evaluation using holdout sets and cross-validation helps track performance accurately, ensuring that the ensemble's strengths are validated on separate data without overfitting, reinforcing trust in its reliability and effectiveness."
+    },
+    {
+      "node_id": 12,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Dimensionality Reduction with PCA Methods",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        2,
+        8,
+        11,
+        16
+      ],
+      "body": "When thinking about Dimensionality Reduction with PCA Methods, I find myself reflecting on how the choice of non-linear transformations\u2014whether through ReLU variants, sigmoid alternatives, or other activation functions\u2014can influence not just the compression of data but also the flow of gradients and the avoidance of flat regions in the loss landscape. This ties into broader concerns about model reliability, such as uncertainty quantification and predictive confidence, since a PCA-based model that loses too much information might produce less reliable predictions with wider error bounds. At the same time, I wonder how robust these reduced representations are to input perturbations; if small changes in the original data lead to significant shifts in the compressed space, then the model's stability and sensitivity to noise become critical factors in its practical utility."
+    },
+    {
+      "node_id": 13,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Kernel Methods and the Kernel Trick in SVMs",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        0,
+        8,
+        14
+      ],
+      "body": "Kernel methods in support vector machines (SVMs) leverage the kernel trick to handle complex, nonlinear decision boundaries by implicitly mapping input data into a higher-dimensional feature space. This approach allows SVMs to find optimal separating hyperplanes even when the data is not linearly separable in its original form. The effectiveness of kernel methods heavily depends on both the choice of kernel function and the evaluation metrics used to assess model performance. Selecting an appropriate metric ensures that the model's success is measured in a way that aligns with the task at hand, while techniques like input perturbation, label smoothing, and data corruption for robustness can improve generalization by making the model less sensitive to noise and variations in the training data. By carefully considering both the kernel function and the evaluation criteria, practitioners can build more resilient and accurate SVM models that perform well on real-world, noisy datasets."
+    },
+    {
+      "node_id": 14,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "The Bias Variance Tradeoff in Learning",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        6,
+        8,
+        9,
+        13,
+        16
+      ],
+      "body": "The Bias Variance Tradeoff in Learning is intricately linked with architectural choices such as residual blocks, which employ identity mappings, shortcuts, and bypass connections to facilitate feature reuse, jumping over layers, and creating direct signal pathways that loop information and reintroduce earlier features into later layers, thereby mitigating issues of vanishing gradients and improving training dynamics. To navigate this tradeoff effectively, techniques like stochastic perturbation, simulated annealing, randomised restarts, and exploration-enhancing noise are used to escape local minima and avoid getting stuck in suboptimal solutions by introducing randomness, mimicking heat-like processes, or restarting training with different initial points. The model's input robustness, perturbation tolerance, and adversarial robustness\u2014its ability to resist small changes, handle noisy data, and maintain stability\u2014are also crucial for ensuring that the chosen architecture and training strategy do not overfit or become overly sensitive to input variations. Ultimately, the metric choice for assessment plays a pivotal role in guiding the learning process, as selecting the right evaluation criteria ensures that success is measured in ways that align with the model's intended performance and generalization capabilities."
+    },
+    {
+      "node_id": 15,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Attention Mechanisms in Transformer Models",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        5,
+        8,
+        19
+      ],
+      "body": "I've been thinking about how attention mechanisms in transformer models might benefit from incorporating curvature information, like through Hessian approximation or Newton-Raphson methods, to refine the learning process\u2014using second derivatives to estimate the shape of the loss surface and guide more informed steps during optimization. It feels like there's a parallel here with neuron pruning techniques, where we remove redundant weights or units based on magnitude, aiming to simplify the network structure without sacrificing performance; maybe similar principles could be applied in attention spaces, trimming less influential attention heads or scaling factors, thereby thinning out the model's complexity while preserving its core ability to focus on relevant parts of the input."
+    },
+    {
+      "node_id": 16,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Versioning Model Checkpoints Across Training Runs",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        8,
+        12,
+        14
+      ],
+      "body": "Versioning model checkpoints across training runs reveals how subtle shifts in training data or hyperparameters can influence a model\u2019s behavior, especially when it comes to uncertainty quantification and input robustness. As I\u2019ve experimented with saving and reloading different checkpoints, I've noticed that models trained under slightly varied conditions can produce notably different predictive uncertainties\u2014some more confident in their outputs, others more hesitant, reflecting a broader range of possible outcomes. This variation also ties into how robust these models are to input perturbations; checkpoints that show better uncertainty estimation often seem more resilient to noisy or adversarially altered inputs, suggesting a deeper connection between a model\u2019s ability to measure its own reliability and its stability in the face of input variations."
+    },
+    {
+      "node_id": 17,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Interpretability and Accountability in Deep Models",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        3,
+        8
+      ],
+      "body": "Interpretability and accountability in deep models are critical for ensuring trust and reliability, especially in high-stakes applications. A key approach discussed in the source involves using approximate models, such as response surface methods and surrogate functions, to create proxy representations that mimic the behavior of complex deep learning systems. These techniques enable analysts to perform model-based search and approximation-driven optimisation, facilitating guided exploration and estimate-based search without relying directly on the opaque original models. By fitting surfaces to model outputs through surface fitting techniques, researchers can gain insights into decision-making processes, enhance transparency, and support more accountable AI systems. This method not only aids in debugging and improving model performance but also helps in aligning AI outcomes with ethical and legal standards."
+    },
+    {
+      "node_id": 18,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Neural Networks as Models of Cognition",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        8,
+        11
+      ],
+      "body": "A recurring thought in my exploration of neural networks as models of cognition is how they seem to mirror certain aspects of human perceptual processing, particularly in their ability to form invariant representations. It's fascinating to observe how deep architectures can extract domain-agnostic features that are stable across variations in input\u2014whether through translation-invariant filters or noise-robust features that remain consistent across contexts. These properties suggest a kind of abstract reasoning, where the network learns generalizable patterns that are resilient to changes in presentation, much like how humans recognize objects regardless of their position, lighting, or minor deformations. This resilience hints at a deeper alignment between artificial neural networks and the brain\u2019s own mechanisms for robust encoding, even if the exact nature of that alignment remains an open question."
+    },
+    {
+      "node_id": 19,
+      "community_id": 0,
+      "community_topic": "Machine learning",
+      "title": "Memorizing Noise Instead of Real Structure",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        8,
+        15
+      ],
+      "body": "I've been thinking about how some models seem to latch onto random fluctuations in data rather than learning the underlying patterns\u2014like memorizing noise instead of real structure. It's frustrating because even with decent performance metrics, the model isn't truly understanding the problem. I wonder if techniques like neuron pruning or structured sparsity could help here by forcing the network to focus on meaningful features. Maybe by trimming weights based on magnitude or compressing layers, we can eliminate the parts that are just picking up on noise. There's something about simplifying the architecture\u2014removing redundant units or thinning out connections\u2014that might push the model toward generalization rather than overfitting to irrelevant details."
+    },
+    {
+      "node_id": 20,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Memory Allocation and Garbage Collection",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        27,
+        37
+      ],
+      "body": "Memory Allocation and Garbage Collection are critical aspects of system performance and reliability, particularly in distributed environments where data is replicated across multiple nodes. Efficient memory management ensures that applications can dynamically allocate and release resources without leaks or fragmentation, while garbage collection automatically reclaims unused memory, preventing resource exhaustion. In systems that rely on replication consistency, such as those using quorum-based agreement or write consistency levels, garbage collection must also account for replica synchronization, ensuring that all copies of data remain in sync and reflect the same state across nodes. This involves tracking data changes, managing data versioning, and enforcing agreement on updates to maintain consistency and prevent conflicts, especially when multiple nodes are involved in concurrent modifications."
+    },
+    {
+      "node_id": 21,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Concurrency Models and Thread Safety",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        36,
+        37
+      ],
+      "body": "As I think through concurrency models and thread safety, I find myself drawn to how low-level optimizations can influence higher-level design decisions. The way instruction selection streamlines code structure or how register allocation affects the efficiency of parallel tasks isn't just a matter of performance\u2014it's about enabling safe and predictable concurrency. When control flow graph transformations simplify execution paths, they make it easier to reason about thread interactions and prevent race conditions. Peephole optimization and rearranging computation order can reduce redundant operations, but only if done with care to preserve correctness. It's a delicate balance between efficiency and safety, where even small changes in how code is structured can have significant implications for thread safety and system reliability."
+    },
+    {
+      "node_id": 22,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Compiler Optimization and Code Generation",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        25,
+        30,
+        37
+      ],
+      "body": "Compiler optimization and code generation play a crucial role in shaping how concurrent operations are handled at the machine level, particularly when it comes to managing shared resources and ensuring thread safety. When translating high-level constructs like mutex locking or semaphore signaling into low-level instructions, the compiler must carefully balance between efficiency and correctness, making sure that critical sections are properly protected against race conditions and overlapping access. At the same time, the generated code needs to support strategies like priority-based dispatching or round-robin allocation, ensuring that threads are scheduled in a way that maintains fairness and balances workload across available processing units. These two aspects\u2014protecting shared resources and managing thread execution\u2014are deeply intertwined, as effective code generation must not only prevent conflicts but also enable smooth coordination and load distribution, ultimately influencing the performance and reliability of concurrent programs."
+    },
+    {
+      "node_id": 23,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Distributed Consensus and Replication Protocols",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        31,
+        35,
+        37
+      ],
+      "body": "Distributed consensus and replication protocols rely heavily on structured mechanisms to ensure consistency and prevent system-wide failures, much like how resource allocation graphs and ordered acquisition strategies help avoid deadlocks in concurrent systems. Just as enforcing lock ordering and detecting cycles in a wait-for graph can break loops and prevent gridlock, careful memory management techniques such as slab allocation and free list tracking aim to minimize fragmentation by arranging memory in ways that reduce wasted space and improve access efficiency. Both domains benefit from systematic approaches\u2014whether through linearizing resource access or reorganizing memory blocks\u2014to maintain stability and performance under complex, concurrent conditions."
+    },
+    {
+      "node_id": 24,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Caching Strategies for Web Services",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        33,
+        37,
+        38,
+        39
+      ],
+      "body": "Caching strategies for web services often involve a combination of deferred instantiation and layered architecture to optimize performance and resource usage. By employing techniques such as on-demand creation and late object allocation, systems can delay the construction of objects until they are actually needed, reducing initial overhead and conserving memory. This approach aligns with block caching and read-ahead buffering, where frequently used data is stored in caches to minimize redundant processing and improve response times. Additionally, maintaining cache coherence through write-back policies and file metadata retention ensures that data remains consistent across different layers of the architecture, supporting efficient and scalable service delivery. These strategies work in tandem within a modular, nested composition of components, allowing for structured composition and stacking parts on top of each other to build complex systems from smaller, manageable blocks."
+    },
+    {
+      "node_id": 25,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Database Indexing and Query Planning",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        22,
+        26,
+        37
+      ],
+      "body": "Database indexing and query planning involve a delicate balance between performance and resource management, much like the strategies used in concurrent task scheduling. Just as priority-based dispatching and work-stealing strategies help distribute workload evenly across threads, effective indexing ensures that queries can be resolved quickly by directing the database engine to the most relevant data locations. Similarly, query planners must make decisions akin to garbage collection mechanisms\u2014assessing which parts of the data are most frequently accessed, much like mark-and-sweep identifies unused memory, and optimizing execution paths to minimize delays, just as generational collection reduces pause times by focusing on recently allocated data. Both domains rely on careful allocation, fairness in resource use, and intelligent prioritization to maintain efficiency under varying loads."
+    },
+    {
+      "node_id": 26,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Container Orchestration with Kubernetes Clusters",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        25,
+        27,
+        34,
+        35,
+        37
+      ],
+      "body": "Thinking through the orchestration of containers with Kubernetes, I find myself drawn to the parallels between state machine design and the way clusters manage transitions between node states, service readiness, and pod lifecycles\u2014each requiring careful encapsulation of finite states and context-aware switching. Ensuring that these transitions are handled gracefully, with condition-based flow and status-driven behavior, feels akin to implementing robust instrumentation of memory access, where static analysis of concurrency and dynamic race detection help prevent unexpected failures in distributed systems. Just as log sequence consistency and event timestamping ensure that operations remain ordered and causally linked across nodes, so too does the orchestration layer need to maintain logs and track events for debugging and recovery. Finally, much like garbage collection ensures memory safety by identifying unused data and optimizing collection pauses, Kubernetes must efficiently manage resources, ensuring that containers are cleaned up when no longer needed, without disrupting ongoing workloads."
+    },
+    {
+      "node_id": 27,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Network Protocols and Packet Routing",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 6,
+      "neighbors": [
+        20,
+        26,
+        29,
+        30,
+        37,
+        38
+      ],
+      "body": "The source explores how modern systems leverage advanced techniques to ensure correctness and efficiency in concurrent and distributed environments. It emphasizes the role of instrumentation in memory access and dynamic race detection, using thread interleaving inspection to uncover hidden conflicts and ensure memory safety through static analysis and memory consistency verification. In parallel computing, these checks are paired with tools that analyze access patterns and identify overlapping reads/writes, while also drawing on principles like the single responsibility principle to maintain modular encapsulation and separation of concerns. Meanwhile, the translation from AST to machine code is discussed in the context of backend transformations, where tree walking and target-specific instruction mapping enable efficient code emission from syntax trees. The work also touches on generic programming techniques that support reusable, type-agnostic components, allowing systems to adapt across various scenarios. These ideas are further contextualized through quorum-based agreement mechanisms and data versioning strategies that ensure replication consistency and keep distributed copies in sync, reinforcing the importance of structured design in both local and networked computing environments."
+    },
+    {
+      "node_id": 28,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Functional Programming and Immutable Data",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        37,
+        38
+      ],
+      "body": "Functional programming emphasizes immutability, which means data structures are not modified after creation. This approach simplifies reasoning about code and supports parallelism, as immutable data cannot be changed by multiple threads simultaneously. In this context, memory management becomes a critical concern. Immutable data can often be stack-allocated, allowing for efficient memory use and automatic deallocation when functions complete. This contrasts with heap allocation, where memory is manually managed or reclaimed by garbage collection. Scope-based deallocation ensures that memory assigned during function calls is automatically reclaimed once the scope ends, reducing the risk of leaks. Manual memory management, while giving more control, increases complexity and potential for errors. Functional programming often leverages automatic memory management to align with its principles of simplicity and safety."
+    },
+    {
+      "node_id": 29,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Type Systems and Static Analysis",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        27,
+        37
+      ],
+      "body": "When thinking about Type Systems and Static Analysis, I find myself drawn to how they can enforce a kind of structural discipline that mirrors the single responsibility principle and separation of concerns. Just as well-designed software benefits from breaking tasks into parts and keeping each part focused, type systems help carve out clear boundaries between different aspects of a program's logic. Static analysis then acts as a vigilant overseer, ensuring that these units remain independent and that interactions between them are well-defined. This synergy between type systems and static analysis not only enhances reliability but also supports modular encapsulation, making it easier to reason about code and maintain it over time. It's as if the compiler is helping us decompose problems in a way that aligns with functional decomposition and component separation."
+    },
+    {
+      "node_id": 30,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Version Control Workflows for Teams",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        22,
+        27,
+        37
+      ],
+      "body": "When working on collaborative version control workflows, ensuring that changes are integrated smoothly often involves mechanisms like mutex locking and semaphore signaling, which help manage access to shared resources and prevent race conditions by enforcing sequential execution and coordinating access among team members. Similarly, in the realm of generic programming, creating reusable code templates through parameterized components allows developers to write type-agnostic designs that adapt to different scenarios, reducing redundancy and increasing flexibility. Just as critical section protection prevents overlap in concurrent modifications, designing with generic principles ensures that code structures remain consistent across varying inputs, making it easier for teams to maintain and extend shared repositories without introducing conflicts or unnecessary duplication."
+    },
+    {
+      "node_id": 31,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Load Balancing Across Server Clusters",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        23,
+        37
+      ],
+      "body": "Load balancing across server clusters involves distributing workloads efficiently to maintain performance and reliability. A key challenge is managing concurrent access to shared resources, which can lead to deadlocks if not handled carefully. Resource allocation graph analysis helps visualize and detect potential bottlenecks, while wait-for graph detection identifies circular dependencies that might cause gridlock. By enforcing ordered resource acquisition\u2014such as acquiring locks in a predefined sequence\u2014we can prevent these cycles from forming. Lock ordering enforcement ensures that all components follow the same access rules, breaking loops and ensuring linear progress. This approach not only prevents deadlocks but also makes system behavior more predictable and easier to debug."
+    },
+    {
+      "node_id": 32,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Asynchronous IO and Event Loops",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        33,
+        37,
+        38
+      ],
+      "body": "Asynchronous IO and event loops offer a compelling way to manage concurrency without the overhead of threads, but their real power emerges when considering how they interact with interface abstraction and runtime behavior modification. By defining clear public APIs and encapsulating behavior behind well-specified contracts, asynchronous systems can hide the complexity of underlying implementations while exposing a consistent interface for interaction. At the same time, event loops enable dynamic trait injection by allowing objects to modify their behavior in response to events, effectively changing how they operate on the fly without altering their fundamental structure. This combination allows for highly flexible and scalable systems where capabilities are defined upfront but can be adapted dynamically as needed, bridging the gap between static design and runtime responsiveness."
+    },
+    {
+      "node_id": 33,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Build Systems and Dependency Management",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        24,
+        32,
+        37
+      ],
+      "body": "In working through the intricacies of build systems and dependency management, I've found that deferring instantiation\u2014whether through on-demand creation or late object allocation\u2014can significantly enhance both performance and modularity, especially when paired with a strong emphasis on interface abstraction. By holding off on making certain objects until they're actually needed, the system avoids unnecessary overhead and keeps resources focused where they matter most. At the same time, defining clear interfaces and encapsulating behavior through contract-based design ensures that dependencies are loosely coupled and easier to manage. This approach allows components to specify what they can do without revealing how they do it, promoting flexibility and reducing the ripple effects of change. The synergy between these two ideas\u2014constructing at use time and defining interaction rules\u2014creates a more resilient and maintainable system, where dependencies are both timely and well-encapsulated."
+    },
+    {
+      "node_id": 34,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Debugging Techniques for Production Systems",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        26,
+        37
+      ],
+      "body": "Debugging production systems often hinges on maintaining log sequence consistency, where event timestamping and total order broadcast become essential for tracing issues through distributed environments. Keeping events in order is not just about recording when things happen, but ensuring logs match across services by replicating them accurately through log replication. Causal ordering helps track cause and effect, making it easier to determine if one event triggered another. When logs are copied between systems, maintaining their sequence is crucial for diagnosing failures. Marking events precisely and ensuring they align across components can turn a sea of data into a coherent narrative, making the difference between guessing and knowing what really happened."
+    },
+    {
+      "node_id": 35,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "API Design and Backward Compatibility",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        23,
+        26,
+        37
+      ],
+      "body": "Designing APIs with backward compatibility in mind often involves careful consideration of how systems evolve without breaking existing integrations, and this can be deeply intertwined with the underlying memory management strategies that support stateful behavior. When an API relies on a state machine design, ensuring that transitions between states are handled gracefully becomes essential\u2014especially when introducing new features or modes that may alter the expected flow. At the same time, efficient memory allocation techniques such as slab allocation or free list management help maintain performance and reduce fragmentation, which is crucial in systems where stateful behavior requires persistent data structures. The ability to switch contexts or modes without disrupting existing functionality hinges on both precise control over state transitions and optimized use of memory, ensuring that changes are absorbed smoothly without introducing instability or inefficiency."
+    },
+    {
+      "node_id": 36,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Understanding the Linux Kernel and OS Internals",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        21,
+        37
+      ],
+      "body": "Diving into the inner workings of the Linux kernel has made me increasingly aware of how deeply optimization permeates every layer of system software. When considering the compilation process, it's fascinating to see how compilers apply a series of transformations\u2014like instruction selection, register allocation, and peephole optimization\u2014to streamline code structure and reduce redundant operations. These steps don't just improve performance; they reshape how instructions are executed, often simplifying execution paths and refining the order of computation. It's a delicate dance between efficiency and clarity, where each optimization must be carefully balanced to ensure that the resulting code is both fast and maintainable. Understanding these processes gives a deeper appreciation for how high-level abstractions are translated into the precise, low-level operations that drive the system."
+    },
+    {
+      "node_id": 37,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "An Overview of Systems and Programming",
+      "role_type": "MOC",
+      "is_moc": true,
+      "degree": 19,
+      "neighbors": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39
+      ],
+      "body": "Programming and systems are deeply intertwined, forming the foundation of modern computing. At its core, programming involves writing instructions that computers can execute, while systems encompass the underlying structures\u2014both hardware and software\u2014that enable these instructions to run efficiently. Together, they address how data is processed, stored, and communicated. Key themes include algorithm design, language paradigms, operating systems, and system architecture. Understanding both allows developers to create robust, efficient, and scalable solutions. As technology evolves, the synergy between programming techniques and system capabilities becomes even more critical, shaping everything from embedded devices to large-scale distributed networks. Mastery of this domain requires a balance of theoretical knowledge and practical application."
+    },
+    {
+      "node_id": 38,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Character Encoding and Text Representation",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        24,
+        27,
+        28,
+        32,
+        37
+      ],
+      "body": "Thinking through how character encoding and text representation tie into the broader picture of systems programming, I find myself considering how abstract syntax trees are translated into machine code, with tree walking being a central part of that process. The way these trees are traversed and instructions emitted depends heavily on the target architecture, requiring careful mapping from abstract structure to concrete form. This translation is not just about generating code but also about how memory is managed\u2014whether through stack allocation during function calls or heap allocation that persists beyond scope. Layered architecture plays a role here too, as compilers and interpreters often build upon nested components, each level handling specific aspects of transformation and execution. Meanwhile, the ability to modify runtime behavior\u2014like dynamically injecting traits into objects\u2014adds another layer of complexity, showing how text representation isn't just static but can influence how systems behave during execution."
+    },
+    {
+      "node_id": 39,
+      "community_id": 1,
+      "community_topic": "Systems / programming",
+      "title": "Redundancy and Graceful Degradation in Systems",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        24,
+        37
+      ],
+      "body": "Redundancy and graceful degradation are essential for building resilient systems, especially when dealing with data storage and retrieval. Ensuring that critical operations like block caching and read-ahead buffering can continue functioning even under partial failure helps maintain system responsiveness. By predicting next reads and storing frequently used data in caches, we reduce latency while also providing a buffer that can absorb minor disruptions. However, these strategies must be balanced with careful write-back policies and cache coherence mechanisms to keep data in sync across replicas. Delayed writes and file metadata retention play a key role in this, allowing the system to recover gracefully if a component fails, while still keeping file info available for ongoing operations."
+    },
+    {
+      "node_id": 40,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Epistemology and the Limits of Knowledge",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        45,
+        51,
+        53
+      ],
+      "body": "Standing at the edge of a vast, untouched landscape, I'm struck by how deeply the natural world seems to embody a kind of quiet harmony\u2014its colors, forms, and rhythms appearing to speak a language of balance and order that feels almost universally appealing. This raises questions about whether such aesthetic experiences are merely subjective or if they hint at something more objective, even moral, in the way nature presents itself. If beauty in the wild is not just a matter of personal taste but reflects an inherent quality that resonates across cultures and individuals, could this suggest a broader kind of universality\u2014perhaps even ethical? Might the way we find value in untouched scenery mirror a deeper, shared understanding of what is right or good, implying that some aspects of morality, like the appreciation of ecological harmony, might also be more objective than we often assume?"
+    },
+    {
+      "node_id": 41,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Free Will and Determinism in Ethics",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        47,
+        51,
+        56
+      ],
+      "body": "When considering the interplay between free will and determinism in ethics, one cannot ignore the unsettling implications of epistemic skepticism, which casts doubt on our ability to claim certain knowledge about human actions and their moral significance. If we are uncertain whether our choices are genuinely free or merely the result of prior causes, then the foundation of ethical responsibility becomes precarious. This uncertainty intersects with modal structure, as it forces us to question what must be true about moral agency and what is merely possible. Can moral accountability exist if all actions are necessitated by prior conditions? Or does the possibility of alternative choices\u2014however uncertain\u2014allow for a framework where ethics can still meaningfully apply? These questions highlight the tension between necessary truths about causality and the contingent facts of human experience, challenging our understanding of both knowledge and moral obligation."
+    },
+    {
+      "node_id": 42,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Phenomenology and the Structure of Experience",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        43,
+        51,
+        54,
+        59
+      ],
+      "body": "Phenomenology invites us to consider how experience is structured not only through individual perception but also through the shared frameworks that shape our understanding of the world. In this light, the structure of experience emerges from both the aesthetic perception that colors our personal valuation of beauty and the moral beauty that imbues ethical actions with a kind of visual appeal. These layers of perception are not isolated; they intertwine within the fabric of social life, where unspoken rules of living together and collective agreement form the foundation for mutual obligation and peaceful coexistence. Just as individual taste is shaped by personal experience, so too are our moral judgments influenced by the shared understanding of duties and rights that bind us in a society built on an implicit deal between people and rulers. In this way, the structure of experience becomes a dynamic interplay between the subjective and the communal, where the beauty of moral behavior resonates as both an aesthetic and ethical force within the lived world."
+    },
+    {
+      "node_id": 43,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Utilitarianism versus Deontological Ethics",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        42,
+        51
+      ],
+      "body": "Utilitarianism and deontological ethics offer contrasting frameworks for evaluating moral actions, with the former emphasizing consequences and the latter focusing on duty and rules. A key distinction lies in how each approach handles subjective experiences, such as aesthetic perception and personal valuation of beauty. While utilitarianism might consider the pleasure derived from an aesthetically pleasing experience as a factor in moral judgment, deontology tends to disregard such feelings, prioritizing adherence to moral laws over individual taste or emotional response. This divergence highlights a broader tension between outcome-based reasoning and principle-based morality, with each philosophy offering different ways to account for the role of personal appreciation in ethical decision-making."
+    },
+    {
+      "node_id": 44,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "The Ship of Theseus and Identity",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        51,
+        53,
+        58
+      ],
+      "body": "The Ship of Theseus paradox raises profound questions about identity, continuity, and change, challenging us to consider whether an object remains the same if all its parts are gradually replaced. In examining this through the lens of epistemic coherence, the discussion often turns on whether our beliefs about identity can remain logically harmonious when confronted with such gradual transformation. A source explores how maintaining internal consistency in our understanding of identity requires aligning ideas about persistence and change, suggesting that our conceptual frameworks must be flexible yet coherent. Meanwhile, the notion of fair allocation emerges indirectly, as the paradox also prompts reflection on how we distribute recognition and continuity across time\u2014ensuring that no part of an object\u2019s history is arbitrarily excluded or overvalued, much like ensuring fairness in resource sharing. In this way, both coherence of belief and principles of fairness are seen as essential to constructing a just and logically consistent understanding of identity."
+    },
+    {
+      "node_id": 45,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Philosophy of Language and Meaning",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        40,
+        48,
+        51
+      ],
+      "body": "The work explores how intrinsic qualities and essential features of objects shape our understanding of meaning, particularly when considering the aesthetic appreciation of natural landscapes. It argues that just as an object's primary substance and substantial basis define its core identity, the pleasing quality of natural settings arises from their inherent characteristics and ecological harmony, rather than from superficial or accidental properties. The text suggests that the beauty found in the wild is not merely a matter of perception but is rooted in the underlying reality of natural systems, where balance and coherence contribute to a deep, intrinsic value that resonates with human experience. This perspective links the philosophical examination of meaning with the appreciation of environmental aesthetics, highlighting how the defining features of nature mirror the essential features that give meaning to all things."
+    },
+    {
+      "node_id": 46,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Existentialism and the Absurd Condition",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        47,
+        51,
+        59
+      ],
+      "body": "In exploring the tension between existentialist freedom and the absurd condition, one must confront the challenge of reconciling individual autonomy with the demands of structured ethical frameworks. The existentialist emphasis on personal choice and meaning-making often clashes with deontological duty, which prescribes moral obligations rooted in rule-based ethics and required behavior, suggesting that certain actions are inherently right or wrong regardless of context. This rigidity can feel alienating to those grappling with the absurd, who may find themselves caught between the desire for authentic self-creation and the pressure to conform to prescribed conduct. Yet, the principle of equal treatment under law and non-discrimination in justice offers a parallel concern: the need for fairness in legal process and uniform application of rules. Just as deontological ethics seeks to impose moral musts on individuals, the legal system aims to ensure that same rules for everyone are upheld without special treatment in courts. Both domains wrestle with balancing structure and freedom, though one does so through personal responsibility and the other through institutional fairness, each reflecting a different but related attempt to navigate the tension between individuality and collective order."
+    },
+    {
+      "node_id": 47,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Social Contract Theory and Legitimacy",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 6,
+      "neighbors": [
+        41,
+        46,
+        51,
+        53,
+        55,
+        58
+      ],
+      "body": "The work explores how legitimacy in governance is grounded in social contract theory, examining the interplay between moral frameworks that shape societal agreements. It contrasts consequentialist evaluation, where the moral worth of actions is judged by their outcomes and effects, with deontological duty, which emphasizes adherence to moral rules and prescribed conduct regardless of consequences. The text also engages with moral relativism, suggesting that cultural ethics and context-dependent morality can influence perceptions of legitimacy, complicating universal standards of justice. Through modal structure, it distinguishes between necessary truths and contingent facts, revealing how social contracts may rest on both logical necessity and empirical possibility. Finally, it touches on non-verbal communication as a means of expressing shared values and transmitting cultural norms, highlighting the symbolic and emotional dimensions that underpin collective moral understanding."
+    },
+    {
+      "node_id": 48,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Aesthetics and the Nature of Beauty",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        45,
+        49,
+        51
+      ],
+      "body": "The exploration of aesthetics and the nature of beauty within this work delves into how intrinsic qualities and essential features define the core of a thing, distinguishing them from non-essential traits that may influence perception but do not alter the substantial basis of an object's value. This perspective is extended to consider the moral evaluation of conduct, suggesting that just as beauty rests on inherent characteristics and defining features, ethical significance of behavior hinges on actions that align with deeper, underlying realities of rightness and wrongness. The text draws parallels between the essential features that constitute the core of a thing and the moral merit of deeds, arguing that both are rooted in a fundamental, intrinsic reality that transcends superficial appearances, thus intertwining aesthetic and ethical considerations within the fabric of human experience."
+    },
+    {
+      "node_id": 49,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Skepticism and the Problem of Induction",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        48,
+        50,
+        51
+      ],
+      "body": "The work explores how skepticism, particularly as it relates to the problem of induction, challenges our ability to form reliable knowledge about the ontology of the world\u2014the fundamental categories, structure of existence, and essence of reality. It questions whether our empirical observations can ever truly reveal the underlying nature of things, or if they merely present appearances that may not correspond to the basics of reality. This epistemological uncertainty has significant implications for the moral value of actions, as it casts doubt on the reliability of our ethical judgments. If we cannot be certain about the structure of existence or the consequences of our behavior, then the ethical significance of conduct becomes similarly uncertain. The text thus connects the philosophical problem of induction with broader concerns about the moral evaluation of deeds, suggesting that skepticism may not only undermine knowledge but also challenge the foundations of moral evaluation itself."
+    },
+    {
+      "node_id": 50,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Political Philosophy and Distributive Justice",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        49,
+        51,
+        52,
+        54
+      ],
+      "body": "Reflecting on political philosophy and distributive justice, I find myself drawn to how our understanding of ontology\u2014what things really are, the fundamental categories that structure existence\u2014informs our sense of duty to others. If justice is rooted in the way we perceive the essence of reality, then it follows that our moral responsibility toward individuals must be shaped by a deeper awareness of the underlying structure of the world. This brings me to consider cross-cultural aesthetics, for just as beauty norms vary widely across societies, so too might our ethical frameworks for fairness and distribution. Recognizing this diversity challenges us to think beyond rigid, universal models of justice, urging a more nuanced approach that respects both the moral obligation to treat others well and the varied ways in which different cultures define what is right and beautiful."
+    },
+    {
+      "node_id": 51,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Surveying Philosophy and Big Ideas",
+      "role_type": "MOC",
+      "is_moc": true,
+      "degree": 19,
+      "neighbors": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "body": "Philosophy explores fundamental questions about existence, knowledge, morality, and the nature of reality. It encompasses diverse traditions and schools of thought that seek to understand the human condition and the universe. Central themes include metaphysics, which examines the nature of being; epistemology, concerned with the theory of knowledge; ethics, dealing with values and moral principles; and logic, which studies reasoning and argumentation. These areas interconnect, as questions about what is real often influence how we know things, and ethical considerations are shaped by our understanding of the world. Philosophy also engages with practical concerns, such as politics, aesthetics, and the mind, offering frameworks for critical thinking and reflection that continue to influence various aspects of life and culture."
+    },
+    {
+      "node_id": 52,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "The Trolley Problem and Moral Intuition",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        50,
+        51,
+        58
+      ],
+      "body": "The Trolley Problem invites reflection on how moral intuition shapes our decisions, revealing the complex interplay between instinct and reasoning. Just as cross-cultural aesthetics highlight how beauty is judged differently across societies, moral intuition suggests that ethical judgments may also vary significantly depending on cultural context and personal experience. The way we reason through dilemmas\u2014whether by focusing on consequences, duties, or virtues\u2014mirrors the structure of argumentation itself, where the order of ideas and the logical framework influence the conclusion. Much like beauty norms evolve over time, so too might our moral frameworks shift as we encounter new perspectives, challenging us to reconsider the rigidity of our initial intuitions."
+    },
+    {
+      "node_id": 53,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Cognitive Biases in Everyday Reasoning",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 6,
+      "neighbors": [
+        40,
+        44,
+        47,
+        51,
+        55,
+        59
+      ],
+      "body": "Navigating everyday reasoning often feels like walking through a maze of cognitive biases, where our judgments are subtly shaped by assumptions we don\u2019t even notice. When it comes to moral questions, I find myself grappling with the tension between moral relativism and the idea of objectivity in ethics\u2014whether right and wrong are truly universal or simply matters of cultural perspective. This struggle is mirrored in how we assess epistemic justification, questioning what makes a belief valid when our understanding is so often filtered through personal and societal lenses. In moments of conflict over fair allocation, I\u2019m reminded that principles of justice can\u2019t be separated from the context in which they\u2019re applied, yet there's an underlying need for standards that transcend individual or cultural differences. This interplay between relativistic ethics and the search for moral universality influences how we think about justified governance, where legitimacy seems to hinge on both consent and the presence of objective ethical criteria. It\u2019s a constant negotiation between what we know, what we believe, and what we\u2019re willing to accept as fair or just."
+    },
+    {
+      "node_id": 54,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Idealized Models in Philosophy of Science",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        42,
+        50,
+        51
+      ],
+      "body": "In exploring the role of idealized models in the philosophy of science, one perspective emphasizes how these models often mirror moral and ethical ideals, suggesting that scientific abstraction can parallel the pursuit of moral beauty and ethical attractiveness. Just as idealized models simplify complex systems to reveal underlying principles, moral behavior may be seen as an idealization that highlights virtue in appearance and the aesthetic virtue of doing what is right. This connection suggests that the appeal of right actions and the beauty of moral behavior are not merely emotional responses but can be understood as analogous to the way scientific models capture essential truths. Similarly, just as these models impose a duty to others by revealing interdependencies within natural systems, they may also inspire a moral responsibility toward individuals, reinforcing the ethical obligation to fellow beings and the necessity of caring for others through both scientific understanding and moral practice."
+    },
+    {
+      "node_id": 55,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Moral Responsibility for Autonomous AI Systems",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        47,
+        51,
+        53
+      ],
+      "body": "The question of moral responsibility for autonomous AI systems raises critical concerns about justified governance and the legitimacy of power, particularly when decisions made by such systems affect human lives. These systems, if not properly governed, may operate without the consent of the governed, undermining the moral basis of power that relies on approval and the right to rule. Just as leaders derive their authority through the people's agreement to be ruled, autonomous AI must be designed with mechanisms ensuring transparency and accountability, aligning with the principle of legitimacy through consent. Similarly, non-verbal communication and symbolic representation play a key role in conveying the ethical implications of AI decisions, serving as expressive mediums that help pass down cultural values and emotional context necessary for informed approval. Just as art and other forms of symbolic expression transmit meaning without words, so too must AI systems be structured to communicate their intentions and consequences clearly, ensuring that the people whose lives are affected have a voice in how they are governed."
+    },
+    {
+      "node_id": 56,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Hermeneutics and the Art of Interpretation",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        41,
+        51,
+        57
+      ],
+      "body": "Hermeneutics, as the art of interpretation, grapples with the tension between understanding and uncertainty, especially when faced with texts that resist clear meaning or when the interpreter's own assumptions cloud perception. In this light, epistemic skepticism emerges not as a barrier to interpretation but as an essential companion\u2014it challenges the assumption that any interpretation is definitively correct, urging us to remain open to multiple readings and the limits of our knowledge. Yet, even within this uncertainty, logical validity provides a necessary anchor; for an interpretation to hold weight, it must follow from its premises in a way that preserves truth and maintains structural coherence. The interplay between doubt and formal reasoning becomes a dynamic space where meaning is neither fixed nor arbitrary, but shaped through rigorous engagement with both text and logic."
+    },
+    {
+      "node_id": 57,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Living Deliberately Through Stoic Practice",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        51,
+        56
+      ],
+      "body": "Living deliberately through Stoic practice involves a continuous effort to align one's actions with rational principles, where logical validity becomes a guiding force in daily decisions. When faced with challenges, the Stoic turns inward, examining thoughts for formal correctness and ensuring that conclusions follow from premises without deviation. This structured approach to reasoning helps preserve truth and maintain consistency in judgment. By adhering to the structure of inference, one avoids emotional missteps and ensures that choices are deductively sound. The Stoic does not merely react but deliberates with clarity, ensuring that each action holds up under scrutiny and remains grounded in reason. In this way, living deliberately is not just about what one does, but how one thinks\u2014ensuring that every step taken is both reasoned and principled."
+    },
+    {
+      "node_id": 58,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Theories of Mind and Mental Representation",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        44,
+        47,
+        51,
+        52
+      ],
+      "body": "Thinking through the interplay between theories of mind and mental representation, it's striking how the coherence of belief shapes our understanding of intentionality and meaning. When we consider how mental states are structured\u2014how beliefs, desires, and intentions align with one another\u2014we see a kind of internal consistency that mirrors the logical harmony required for any argument structure to hold water. Just as a moral judgment might hinge on consequentialist evaluation, where the value of an action is determined by its outcomes rather than its inherent qualities, so too does the mind's capacity for representation depend on how well its components fit together in a logically coherent framework. The way ideas are arranged within the mind, much like the form of reasoning in ethical deliberation, determines whether they can support a unified view of the world or fall into disarray."
+    },
+    {
+      "node_id": 59,
+      "community_id": 2,
+      "community_topic": "Philosophy / ideas",
+      "title": "Tacit Knowledge and Skills We Cannot Explain",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        42,
+        46,
+        51,
+        53
+      ],
+      "body": "Tacit knowledge, as explored in the source, refers to the skills and understanding that cannot be fully articulated or transferred through formal instruction, often learned through experience and practice. The discussion connects this concept with epistemic justification, emphasizing how belief and knowledge are grounded not only in explicit reasoning but also in unspoken, intuitive understandings that shape our ability to act and decide. This implicit foundation of knowledge is closely tied to the agreement among people, as shared norms and mutual obligations form the basis of societal cooperation and legal systems. Just as tacit skills underpin individual competence, unspoken rules of living together and collective understanding of rights and duties support the structure of justice, ensuring equal treatment under law and fairness in legal processes, even when these principles cannot always be explicitly stated or proven."
+    },
+    {
+      "node_id": 60,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Unreliable Narrators in Modern Fiction",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        65,
+        71,
+        77
+      ],
+      "body": "Unreliable narrators in modern fiction often serve as a lens through which the complexities of interpersonal development are revealed, their shifting perspectives mirroring the dynamic shifts and affectional trajectory of relationships. As characters navigate their interactions, the unreliability of their accounts can both obscure and illuminate the path of their connection, making the reader question not only the events but also the evolving nature of the bonds themselves. This technique is often grounded in cultural narrative scaffolding, where the unreliable voice becomes a bridge between individual experience and tradition-based storytelling structure, embedding personal growth within a broader historical context. By using old ways to shape the story, authors can explore how relationships change over time while simultaneously anchoring these changes in a heritage-informed narrative framework that resonates with deeper, collective memory."
+    },
+    {
+      "node_id": 61,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Symbolism in Twentieth Century Poetry",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        65,
+        68,
+        70,
+        78
+      ],
+      "body": "In examining Symbolism in Twentieth Century Poetry, a key discussion centers on how poets navigate the tension between genre-based audience expectations and the need for original expression, often achieving a delicate balance by meeting the standards the genre sets while introducing fresh symbolic layers that enrich rather than disrupt the usual experience of the genre. This approach is frequently aligned with a commitment to source fidelity, as poets draw from literary traditions with textual accuracy and intertextual consistency, preserving the essence of earlier works while infusing them with new meaning. At the same time, these poems often reflect ethical uncertainty, portraying characters and situations caught in moral complexity where decisions are fraught with ambiguity, revealing the inner conflicts and value tensions that define human experience."
+    },
+    {
+      "node_id": 62,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "The Hero's Journey in Epic Narrative",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        65,
+        74,
+        76
+      ],
+      "body": "The Hero's Journey in epic narrative isn't just about external quests or grand adventures\u2014it's deeply rooted in the psychological transformation of the protagonist, where inner turmoil resolution and emotional growth trajectory become as significant as any battle fought. As the hero navigates moral dilemmas and works through personal issues, they're not only figuring out who they are but also changing how they see themselves, which often mirrors the broader thematic coherence in adaptation. Whether in literature or film, the same message must carry forward, ensuring that resonant motifs and core themes remain intact even as the form changes. This cross-format thematic continuity allows the hero's self-realization process to feel authentic across media, proving that the journey is as much about internal alignment as it is about external triumph."
+    },
+    {
+      "node_id": 63,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Nonlinear Storytelling in Contemporary Film",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        65,
+        70,
+        74
+      ],
+      "body": "Nonlinear storytelling in contemporary film often serves as a powerful vehicle for cultural motif integration, allowing filmmakers to weave symbolic borrowing across traditions into the very fabric of narrative structure. This technique not only disrupts chronological order but also invites viewers into a space where transcultural iconography and cross-ethnic symbolic resonance are given room to breathe and interact. At the same time, characters' verbal identity expression becomes more pronounced in such fragmented timelines, as their speech patterns, dialogue-driven identity, and verbal fingerprint emerge more clearly against the disrupted backdrop. The way they talk shows who they are, their words revealing their nature even more starkly when the story itself is in flux, creating a rich interplay between how language functions as a trait and how cultural symbols migrate across contexts to shape meaning."
+    },
+    {
+      "node_id": 64,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Adaptation from Novel to Screenplay",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        65,
+        73,
+        78
+      ],
+      "body": "Adaptation from novel to screenplay is a delicate dance between fidelity and reinvention, where the challenge lies not only in translating words into images but in preserving the essence of characters and their motivations while making them resonate on screen. Keeping a character's intent consistent\u2014staying true to their reasons, maintaining their purpose, and ensuring their actions align with their goals\u2014is crucial, yet it must be balanced with the demands of visual storytelling. At the same time, any adaptation that touches on cultural memory embodiment carries the weight of representing shared history, making the past visible in a way that feels both authentic and accessible. These two concerns\u2014behavioral coherence and historical consciousness\u2014are intertwined, as a character\u2019s consistent drive often reflects the values and memories of the collective past they inhabit, requiring the adapter to navigate both inner and outer worlds with care."
+    },
+    {
+      "node_id": 65,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "A Map of Literature and Film",
+      "role_type": "MOC",
+      "is_moc": true,
+      "degree": 19,
+      "neighbors": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "body": "Literature and film are deeply interconnected art forms that explore the human experience through narrative, character, and theme. Both mediums use storytelling to reflect cultural values, challenge societal norms, and evoke emotional responses. Literature often delves into internal psychological landscapes, while film enhances storytelling with visual and auditory elements, creating immersive worlds. Common themes include love, conflict, identity, and morality, which are expressed through diverse genres and styles. Adaptations of literary works into films highlight the versatility of stories across media, while original screenplays contribute unique perspectives to the shared landscape of narrative art. Together, they offer profound insights into the human condition, shaping and reflecting the evolving cultural and historical contexts in which they are created."
+    },
+    {
+      "node_id": 66,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Magical Realism in Latin American Fiction",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        65,
+        78,
+        79
+      ],
+      "body": "When considering how Magical Realism in Latin American Fiction translates across different media, it becomes clear that the essence of the genre must be both preserved and reimagined through a medium-specific lens\u2014reshaping for the new medium while keeping to the standard way of building the tale. The challenge lies in maintaining the genre's unique blend of the real and the fantastical, which often relies on subtle, context-driven storytelling, while also adhering to the conventions of film or other formats that may prioritize visual spectacle or linear progression. This requires a delicate balance between format-informed reworking and genre-conforming storytelling, ensuring that the story remains true to its roots even as it adapts to the demands of a different platform."
+    },
+    {
+      "node_id": 67,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Memory and Nostalgia in Coming of Age Stories",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 1,
+      "neighbors": [
+        65
+      ],
+      "body": "In coming-of-age stories, memory and nostalgia often serve as emotional anchors, shaping characters' identities and their understanding of growth. These narratives frequently revisit past moments with a lens of idealization, where childhood memories are tinged with warmth and simplicity, contrasting sharply with the complexities of adulthood. This interplay between recollection and present reality can highlight the bittersweet nature of growing up\u2014where nostalgia isn't just a feeling but a force that influences decisions and relationships. As characters navigate their transitions, they often grapple with the tension between who they were and who they are becoming, using memory not just to reflect on the past, but to make sense of their evolving selves."
+    },
+    {
+      "node_id": 68,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Tragic Structure in Shakespearean Drama",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        61,
+        65,
+        75
+      ],
+      "body": "Thinking about how Shakespeare's tragic structure holds up across different media makes me consider how essential mood consistency is in preserving the core emotional impact of a story. Whether it's on stage, in film, or even in a novel adaptation, keeping that same heavy, somber tone intact is crucial\u2014it's what makes the tragedy feel real and resonant. But it's not just about maintaining the mood; it's also about meeting the expectations that come with the genre. Shakespearean tragedy has certain emotional beats and narrative arcs that audiences have come to recognize, and any adaptation needs to align with those conventions if it's going to satisfy the genre's standards. If you stray too far from the emotional style or the structural rhythm, you risk alienating the very audience you're trying to engage. So, in translating these plays into other formats, it's a balancing act between staying true to the original mood and ensuring that the genre's expectations are met\u2014both are necessary for a successful adaptation."
+    },
+    {
+      "node_id": 69,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Voice and Perspective in First Person Novels",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        65,
+        71,
+        77,
+        78
+      ],
+      "body": "In first-person novels, the way the story wraps up often hinges on how the narrator's voice interacts with the formal conventions of genre storytelling, shaping both the narrative resolution and the emotional weight of closure. Whether it\u2019s a mystery that leans on the standard structure of suspense and revelation or a literary novel that subverts expectations, the ending's resolution process is deeply influenced by the recurring thematic motifs that have been woven throughout the tale. The narrator\u2019s perspective doesn\u2019t just recount events\u2014it filters them through personal biases, memories, and emotional stakes, which in turn affect how the final settling of the tale feels to the reader. This interplay between voice and genre-bound patterns can make the ending feel inevitable or surprising, depending on how well the themes have been echoed and how tightly the narrative resolution aligns with the story\u2019s internal logic."
+    },
+    {
+      "node_id": 70,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Cinematography and Visual Storytelling Technique",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        61,
+        63,
+        65,
+        73
+      ],
+      "body": "The integration of cultural motifs and symbolic borrowing across traditions enriches visual storytelling by embedding narratives with deeper, shared meanings that resonate beyond individual contexts, yet when adapting such material, filmmakers must balance this cross-ethnic symbolic resonance with a commitment to source fidelity, ensuring that the core essence and spirit of the original remain intact despite the transformation through cinematic interpretation. This tension between cultural symbol migration and textual accuracy becomes particularly poignant in stories shaped by trauma-induced change, where characters and settings evolve through adversity-fueled metamorphosis, reflecting both the resilience-driven evolution of individuals and the adaptational loyalty required to honor the source material while allowing it to breathe anew through visual innovation."
+    },
+    {
+      "node_id": 71,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "The Anti-Hero in Postwar American Fiction",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        60,
+        65,
+        69,
+        73
+      ],
+      "body": "The anti-hero in postwar American fiction emerges not only as a reflection of societal disillusionment but also as a product of carefully orchestrated narrative techniques that shape their journey and impact. The rhythm of storytelling\u2014marked by deliberate pacing, the timing of narrative beats, and the spacing of key moments\u2014plays a crucial role in conveying the anti-hero\u2019s internal conflict and external struggles. These elements are often framed within genre-specific structural templates, where adherence to formal conventions and standard building blocks of the genre provide a familiar yet subversive backdrop for the anti-hero\u2019s deviations from traditional heroism. At the same time, the story is deeply embedded in cultural narrative scaffolding, drawing on tradition-based storytelling structures and historical context embedding to root the anti-hero\u2019s experiences in the broader socio-political landscape of the era."
+    },
+    {
+      "node_id": 72,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Dystopian Futures in Speculative Fiction",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        65,
+        75
+      ],
+      "body": "Dystopian Futures in Speculative Fiction often serve as a mirror to our present anxieties, refracting them through imagined extremes. When these narratives are adapted, the authorial imprint becomes a crucial element in shaping how the new version feels\u2014whether it leans toward bleak fatalism or offers glimmers of resistance. The writer's influence is palpable in the tonal shifts, the pacing, and even the choice of narrative perspective, each contributing to the unique touch of the adapter. This creative signature in adaptation can either amplify the original's themes or introduce fresh interpretations that resonate with new audiences, ensuring that the story remains alive and relevant across different media and eras."
+    },
+    {
+      "node_id": 73,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Irony and Satire in Political Novels",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        64,
+        65,
+        70,
+        71
+      ],
+      "body": "The interplay of irony and satire in political novels often hinges on the rhythm of storytelling, as the timing of narrative beats and the pacing of events can amplify or subvert the intended critique. By carefully distributing key moments and controlling the speed of the narrative, authors not only shape reader perception but also embed cultural memory embodiment, ensuring that collective past representation resonates through layered irony and pointed satire. This deliberate orchestration allows for a portrayal of the past in creative works that is both reflective and transformative, as it often mirrors trauma-induced change and resilience-driven evolution, showing how adversity-fueled metamorphosis can be both a personal and societal catalyst, shaping characters and societies alike through the lens of hardship and growth."
+    },
+    {
+      "node_id": 74,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Sound Design and Mood in Film",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        62,
+        63,
+        65
+      ],
+      "body": "In examining the interplay between sound design and mood in film, a key insight from the source is how thematic continuity across formats can be deeply influenced by auditory elements. The way characters express themselves verbally\u2014how they talk, the rhythm and tone of their speech\u2014often becomes a crucial component in transferring resonant motifs from literature to film, ensuring that the core message remains intact even as the medium shifts. Sound design, therefore, isn't just about atmosphere; it's a vehicle for preserving thematic coherence, allowing the same ideas to resonate powerfully in a new form. By aligning verbal identity expression with carefully crafted soundscapes, filmmakers can carry forward the essence of a story\u2019s themes, making sure that what matters most in the original work still holds significance on screen."
+    },
+    {
+      "node_id": 75,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Character Arcs in Serialized Television",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        65,
+        68,
+        72
+      ],
+      "body": "Character arcs in serialized television often hinge on maintaining a consistent emotional tone across different narrative formats, ensuring that the mood preserved in cross-medium storytelling aligns with the genre's expected emotional style. Whether translating a novel into a show or reimagining a film as a series, the authorial imprint must remain clear, shaping the adaptational voice with a stylistic imprint that feels true to the original while embracing the new medium\u2019s possibilities. The emotional atmosphere fidelity of a character\u2019s journey is crucial\u2014whether dark and brooding or light and whimsical\u2014the same feeling must carry through, even as the format shifts. This tonal coherence in genre adaptation ensures that the story's unique touch and the writer's influence remain recognizable, giving the series its own personality without losing the essence of what made the source material resonate in the first place."
+    },
+    {
+      "node_id": 76,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "The Bildungsroman as Narrative Form",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        62,
+        65
+      ],
+      "body": "The Bildungsroman, as a narrative form, is deeply concerned with the psychological transformation of its protagonist, tracing their emotional growth trajectory from innocence to self-realization. It's a journey marked by inner turmoil resolution and the working through of personal issues, often set against the backdrop of societal expectations. At its core, the form explores how characters figure out who they are, navigating moral dilemmas and overcoming inner struggles that shape their identity. This process isn't just about changing how they see themselves, but also about dealing with moral questions that challenge their values. The Bildungsroman invites readers into the messy, often painful, yet ultimately transformative experience of self-discovery."
+    },
+    {
+      "node_id": 77,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Setting as Character in Regional Fiction",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        60,
+        65,
+        69
+      ],
+      "body": "In regional fiction, setting often transcends its role as mere backdrop to become a character in its own right, shaping and being shaped by the interpersonal development of those within it. The way characters connect and grow is frequently mirrored by the landscape around them\u2014whether through the slow erosion of a riverbank or the stubborn persistence of a local tradition\u2014offering a parallel to the bond progression and dynamic shifts in human relationships. Recurring thematic motifs, like the recurring image of a particular tree or the persistent mention of seasonal change, reinforce this interplay, echoing the emotional arcs of characters while grounding their journey in the tangible, often unspoken rhythms of place. In this way, the setting doesn't just reflect the story's themes; it becomes a silent participant in the unfolding of relationships, its symbolic recurrence echoing the path of connection and the evolving ways people relate to each other over time."
+    },
+    {
+      "node_id": 78,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Character Development in Fiction and Film",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        61,
+        64,
+        65,
+        66,
+        69
+      ],
+      "body": "Character development in fiction and film hinges on how a story's denouement structure unfolds, as the resolution must not only tie up loose ends but also reflect the internal journeys of its characters. For a character to feel authentic, their goal alignment must remain consistent throughout, ensuring that their actions are driven by a clear, unchanging motivational through-line, even when faced with ethical uncertainty or moral complexity. When transitioning from page to screen, medium-specific reimagining becomes crucial\u2014reshaping the narrative for film requires not just visual adaptation but also a rethinking of how character motivations and conflicts are conveyed, often emphasizing behavioral coherence through visual storytelling. The way the ending is handled, whether through closure techniques or ambiguous resolution, can significantly affect how audiences perceive the character's arc, especially when their decisions hover in the gray area between right and wrong."
+    },
+    {
+      "node_id": 79,
+      "community_id": 3,
+      "community_topic": "Literature / film",
+      "title": "Close Reading as a Literary Method",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        65,
+        66
+      ],
+      "body": "Close reading as a literary method reveals how deeply embedded convention adherence is in storytelling, even when authors seem to be breaking from tradition. When analyzing a text closely, one often finds that even the most innovative narratives are, at their core, following the standard way of telling the story\u2014using the typical structure for the type, whether it's the three-act setup of a drama or the hero\u2019s journey in a fantasy. This isn\u2019t necessarily a limitation; rather, it shows how genre-conforming storytelling provides a framework that both challenges and reinforces expectations. By paying attention to these conventional narrative structures, close reading helps uncover the subtle ways in which stories both honor and subvert the templates they seem to follow."
+    },
+    {
+      "node_id": 80,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Footwork Technique on Vertical Slab",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        85,
+        92,
+        96
+      ],
+      "body": "Before starting a climb on a vertical slab, it's essential to consider both the immediate environment and the subtle shifts in conditions that can influence footwork. Checking the local weather isn't just about knowing if it's going to rain or get cold\u2014it's about understanding how sudden temperature drops can stiffen fingers and make footholds less forgiving, while rain can turn even the most solid holds into slippery hazards. At the same time, a pre-climb risk evaluation means more than just looking for loose rock; it involves assessing how wind exposure might affect balance, how visibility changes with light or weather, and whether the climb's structure itself is compromised by previous use or natural wear. All these factors shape how you place your feet, how much force you can apply, and when to adjust your approach mid-ascent."
+    },
+    {
+      "node_id": 81,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Crimping and Finger Strength Training",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 1,
+      "neighbors": [
+        85
+      ],
+      "body": "Crimping is such a specific and intense part of climbing that it really makes you focus on finger strength in a way nothing else does. I've been working on campus board exercises more, trying to build up the small muscles in my fingers that aren't usually engaged in regular climbing. It's tough, but I can feel the difference already\u2014my fingers are holding better on tiny edges and crimps. I'm also paying more attention to how I use my fingers during climbs, trying to distribute pressure more evenly rather than relying on just one or two fingers. It's a slow process, but I think it's essential for improving both my technique and overall strength."
+    },
+    {
+      "node_id": 82,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Route Reading Before the First Attempt",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        85,
+        87,
+        99
+      ],
+      "body": "Route reading before the first attempt involves more than just visual assessment\u2014it requires an understanding of the social and procedural landscape of the climbing environment. Before attempting a route, climbers should familiarize themselves with climbing wall sharing protocols, such as using quiet zones, respecting belay station usage rules, and properly resetting routes after use, all of which contribute to a smooth and safe experience for everyone. Equally important is effective climbing team coordination, where clear ascent communication protocols and climber-to-climber safety signals ensure that both partners are always aware of each other\u2019s movements and intentions. These practices not only prevent accidents but also foster a culture of respect and consideration, making the climbing environment more enjoyable and accessible for all participants."
+    },
+    {
+      "node_id": 83,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Trad Gear Placement in Cracks",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        85,
+        92
+      ],
+      "body": "Trad gear placement in cracks is a critical skill that involves understanding the rock's structure and selecting the right gear for each type of feature. A well-placed piece can mean the difference between a secure climb and a dangerous fall. The source emphasizes the importance of assessing the crack's width, depth, and shape to determine the most appropriate placement technique\u2014whether it be using nuts, cams, or hexes. It also highlights the need for climbers to practice placing gear in various conditions to build intuition and efficiency. When climbing dynamically, such as with dynamic reaches, footwork, or upper body movement, proper gear placement becomes even more crucial. Dynamic transitions often require precise gear placements to catch falls or provide support during momentum-driven moves, making it essential to anticipate the need for protection in advance."
+    },
+    {
+      "node_id": 84,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Redpointing Strategy for Hard Routes",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 1,
+      "neighbors": [
+        85
+      ],
+      "body": "When tackling a hard route redpoint, I find it crucial to balance aggression with patience. Rushing through moves can lead to fatigue and poor performance, while overly cautious approaches may break momentum. I focus on identifying key sections that require precise technique or rest opportunities, then plan a route through them that feels sustainable. I often practice sequences in isolation before linking them, which helps build muscle memory and confidence. It's also important to manage energy by pacing the climb, ensuring I don't burn out early. Mental preparation is just as vital\u2014visualizing success and staying calm under pressure can make a big difference when things get tough. Ultimately, redpointing is as much about strategy and mindset as it is about physical ability."
+    },
+    {
+      "node_id": 85,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "The Complete Climbing Reference Guide",
+      "role_type": "MOC",
+      "is_moc": true,
+      "degree": 19,
+      "neighbors": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "body": "Climbing is a multifaceted activity that encompasses both sport and recreation, involving the ascent of natural rock formations, artificial structures, or other challenging terrain. It requires a combination of physical strength, technical skill, and mental focus, with practitioners utilizing specialized equipment such as ropes, harnesses, and climbing shoes. The discipline has evolved into various forms, including bouldering, lead climbing, and top roping, each with distinct techniques and safety considerations. Climbing also fosters a deep connection with nature, often taking place in dramatic landscapes that highlight the beauty and complexity of the environment. As both an individual pursuit and a social activity, it promotes personal growth, teamwork, and a profound respect for the natural world."
+    },
+    {
+      "node_id": 86,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Belay Technique and Fall Management",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        85,
+        88,
+        92,
+        97
+      ],
+      "body": "Effective belay technique and fall management are crucial for ensuring safety in climbing, beginning with precise foot placement and climbing foot technique. Proper use of toes and heels, along with thoughtful foot positioning and climbing footwork strategy, allows climbers to maintain balance and control, reducing the likelihood of a fall. At the same time, harness fit optimization plays a key role in both performance and safety\u2014ensuring leg loop tensioning is correct, pelvic support alignment is maintained, and chest strap positioning is adjusted properly can make a significant difference in comfort and protection during a fall. Additionally, climbers should be familiar with rescue protocols for climbers, including emergency descent methods and evacuation strategies, so they can plan safe ways down or call for help if needed, ensuring that even in the event of an accident, there are clear steps to manage the situation effectively."
+    },
+    {
+      "node_id": 87,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Dynamic Movement and Momentum Control",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        82,
+        85,
+        90,
+        94
+      ],
+      "body": "When climbing, assessing the terrain becomes second nature, especially when dynamic movement and momentum control are involved\u2014reading the rock, evaluating the route, and considering how weather might shift the stability of the holds or snowpack is crucial for making safe, informed decisions on the best way up. But even with the best route evaluation, knowing how to share the climbing wall politely, whether indoors or outdoors, ensures that others can climb safely too, respecting quiet zones and properly resetting routes after use. All of this ties into the physical coordination required: timing your limbs so that arms and legs move in sync, engaging muscles in a way that allows for smooth transitions, using both sides of the body at once to maintain momentum and control through each dynamic movement."
+    },
+    {
+      "node_id": 88,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Overhang Climbing and Core Tension",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        85,
+        86
+      ],
+      "body": "Overhang climbing demands a unique engagement of the core, where tension becomes not just a physical necessity but a mental discipline. When hanging from an overhanging wall, the body is constantly in a state of suspension, requiring the core muscles to act as both stabilizer and lifeline. This tension isn't just about holding on\u2014it's about maintaining control, balance, and readiness for movement. It's easy to forget that in these positions, the core is the unsung hero, working tirelessly to keep everything aligned. But beyond the physical, there's a deeper awareness that comes with overhang climbing: the need to always be thinking about escape routes, emergency descent methods, and safety exit planning. Even in the most intense moment of focus, a climber must carry the quiet knowledge of how to get out if things go wrong\u2014because in overhangs, where the ground feels far away, that preparation can be the difference between a challenge and a crisis."
+    },
+    {
+      "node_id": 89,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Chalk Use and Skin Care",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        85,
+        99
+      ],
+      "body": "When climbing, chalk is more than just a grip aid\u2014it's part of a broader strategy for skin care and performance. I've noticed that how I use chalk can influence not just my hold, but also how my hands recover between sessions. Keeping my hands dry and chalked helps prevent blisters, but I've also learned that it's just one piece of the puzzle. When climbing at higher altitudes, I find myself thinking more about gradual ascent planning and checking how much air I'm getting. Staying hydrated and keeping water up is crucial, especially when going up slowly and taking days off to adjust. It's all about staying healthy at high places, managing oxygen levels, and making sure my body isn't just surviving the climb, but thriving through it."
+    },
+    {
+      "node_id": 90,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Multi Pitch Logistics and Rope Management",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        85,
+        87
+      ],
+      "body": "In multi-pitch climbing, effective logistics and rope management are essential for ensuring safety, efficiency, and progress on longer routes. A key aspect of this involves understanding how climbers can optimize their physical movements to reduce fatigue and increase control. Proper rope management includes techniques for securing, retrieving, and managing the rope between pitches, while logistics involve planning rest points, anchor placements, and gear distribution. An essential component of movement efficiency is the coordination between limbs\u2014how arms and legs work together in a synchronized manner to maintain balance and momentum. Timing your moves, using both arms and legs at once, and ensuring smooth muscle engagement coordination can significantly improve performance and reduce the risk of injury. Dynamic limb interaction and movement sequencing are critical for navigating complex terrain with precision and control."
+    },
+    {
+      "node_id": 91,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Bouldering Problems and Beta Sequences",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 1,
+      "neighbors": [
+        85
+      ],
+      "body": "I've been thinking a lot lately about how beta sequences can either enhance or hinder the learning process when tackling new bouldering problems. Sometimes, knowing the exact sequence of moves feels like having a map to a hidden cave\u2014it gives direction and confidence. But other times, it takes away the mystery and the chance to discover the problem on my own terms. There's something deeply satisfying about figuring out a sequence through trial and error, even if it means falling more often. I wonder where the balance lies between using beta as a tool for progression and allowing the problem to teach me naturally. It's a subtle dance between guidance and exploration that I'm still trying to navigate."
+    },
+    {
+      "node_id": 92,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Rest Positions and Recovery on Route",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        80,
+        83,
+        85,
+        86,
+        96
+      ],
+      "body": "Rest positions and recovery on route are as much about mental strategy as they are about physical execution, and the way you place your feet can make or break a successful recovery. Climbing foot technique\u2014using toes and heels effectively, positioning for balance and leverage\u2014can turn a difficult rest into a moment of calm, allowing the body to reset before pushing on. When recovering, I find myself thinking not just about where my feet land, but how they contribute to the next move, using foot positioning tricks that minimize effort and maximize stability. This is especially important when route finding becomes challenging, as good footwork can help maintain focus and direction even when topographic map reading or compass orientation isn\u2019t possible. Meanwhile, microclimate analysis\u2014checking for sudden changes in temperature, wind, or precipitation\u2014can influence how I use my body during recovery, ensuring that dynamic moves are timed with conditions that allow for safe, efficient movement. It's a delicate balance between preparation and adaptability, where every choice in foot placement and recovery strategy is informed by the ever-changing interplay of technique, terrain, and environment."
+    },
+    {
+      "node_id": 93,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Flagging and Body Positioning Drills",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        85,
+        94
+      ],
+      "body": "Flagging and body positioning drills are essential components of climbing training that focus on improving balance, control, and efficiency on the wall. These drills help climbers develop the ability to place their feet precisely and maintain a stable body position, which is crucial for both lead and sport climbing. A key aspect of these exercises involves practicing flagging techniques\u2014using one leg to stabilize the body while the other works on holds\u2014to enhance dynamic movement and balance. Effective body positioning also requires an understanding of anchor building techniques, as secure and well-placed anchors are fundamental to safe climbing practices. Ensuring anchor point stability, using appropriate anchor material selection, and applying anchor placement logic all contribute to making sure the anchor is safe and strong. By integrating these principles into flagging and body positioning drills, climbers can improve their overall performance while reinforcing the importance of proper anchor systems in climbing."
+    },
+    {
+      "node_id": 94,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Training Periodization for Climbing Season",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        85,
+        87,
+        93
+      ],
+      "body": "Training periodization for climbing season involves structuring training phases to align with the climber's goals and the demands of the climbing environment. A well-organized periodization plan considers both the physical preparation of the climber and the external factors that influence climbing conditions, such as terrain assessment, route evaluation, and weather impact analysis. Just as climbers must evaluate the ground to decide on the safest path and ensure snow stability before proceeding, training programs should incorporate phases that build strength, endurance, and technique in a way that mirrors the challenges of real climbs. Similarly, anchor building techniques and anchor point stability are critical for safety during climbs, just as a periodized training plan ensures that each phase builds upon the previous one to create a strong, resilient climber capable of handling the demands of the climbing season."
+    },
+    {
+      "node_id": 95,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Outdoor Ethics and Crag Etiquette",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        85,
+        97,
+        99
+      ],
+      "body": "Effective belaying starts with a solid foundation in top-rope belay setup, where beginner-friendly anchor points and simple belay device usage make learning safe and approachable. Low-force belay techniques, combined with introductory belay training, help new climbers gain confidence by emphasizing how to tie up safely and use easy ways to secure the climber. Basic rope handling and gentle ways to catch falls are essential components of first-time belay lessons, ensuring that both climber and belayer remain protected throughout the process. Meanwhile, progressive route selection supports this growth by encouraging climbers to choose climbs that align with their session goals and skill-specific training sequences. Structured climbing practice, whether through skill-focused sessions or planned climbing workouts, ensures that each climb contributes meaningfully to a climber\u2019s development, reinforcing both technical ability and ethical awareness on the crag."
+    },
+    {
+      "node_id": 96,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Anchor Building at the Sport Crag",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        80,
+        85,
+        92
+      ],
+      "body": "Standing at the base of a sport crag, I find myself caught between the precision of navigation tools and the instinctive caution that comes with pre-climb evaluation. The topographic map in my hand offers a skeletal outline of the terrain, but it's the compass that orients me, aligning my steps with the contours I\u2019ve memorized. GPS tracking guides me along familiar paths, yet it\u2019s the landmarks\u2014those subtle outcrops and distant trees\u2014that anchor my sense of place. As I move upward, I pause to assess the route, scanning for loose rock or unstable holds that might compromise ascent safety. Each bolt and hold is a silent whisper of potential danger, urging me to slow down and think through the climb\u2019s risks before committing to the path ahead."
+    },
+    {
+      "node_id": 97,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Heel Hooks and Toe Hooks Technique",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        85,
+        86,
+        95
+      ],
+      "body": "When working on heel hooks and toe hooks, it's essential to pair these techniques with a structured approach that ensures each session contributes meaningfully to your growth\u2014choosing climbs that specifically target these movements, designing sequences that build progressive strength and precision, and aligning your goals with the routes you select. Just as important is ensuring your gear supports you physically; a properly adjusted harness with snug leg loops, correct chest strap tension, and aligned pelvic support can make all the difference in how effectively you execute these techniques, allowing you to focus fully on movement rather than discomfort, reinforcing the connection between technical skill and physical preparedness."
+    },
+    {
+      "node_id": 98,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "When Climbing Movement Becomes Instinctive",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 1,
+      "neighbors": [
+        85
+      ],
+      "body": "There\u2019s a moment during a climb when the body seems to take over, moving with a fluidity and precision that feels almost otherworldly\u2014this is when climbing movement becomes instinctive. It's not about strength or technique anymore, but about trust, both in the rock and in oneself. The mind quiets, and the body remembers what it knows how to do, guided by muscle memory and a deep, intuitive understanding of balance and motion. It's a shift from thinking to feeling, from effort to grace, and in that moment, climbing becomes less about conquering the wall and more about merging with it, moving as if the rock itself is guiding the way."
+    },
+    {
+      "node_id": 99,
+      "community_id": 4,
+      "community_topic": "Climbing",
+      "title": "Backing Up Marginal Gear with Equalization",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        82,
+        85,
+        89,
+        95
+      ],
+      "body": "When ascending high-altitude routes, gradual ascent planning is essential to allow the body time to acclimatize, which includes monitoring oxygen levels and keeping hydration under control by regularly consuming water and scheduling rest days to adjust. This approach not only helps prevent altitude sickness but also ensures climbers remain healthy at high places by going up slowly and checking how much air they're getting. Just as careful planning is vital for the climb itself, proper top-rope belay setup with beginner-friendly anchor points and simple belay device usage ensures safety during training and climbing, especially when learning how to tie up safely and use low-force belay techniques. Effective climbing team coordination signals and ascent communication protocols are equally crucial, enabling climbers to maintain safety through clear signals and communication methods while on the wall, reinforcing trust and cooperation between partners throughout the climb."
+    },
+    {
+      "node_id": 100,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Morning Pages and Daily Reflection",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        102,
+        104,
+        110,
+        112,
+        117
+      ],
+      "body": "Morning Pages and Daily Reflection have become a cornerstone of my personal growth, offering a space where journaling-based self-accountability meets the deep work of clarifying internal emotional states. Through writing, I hold myself responsible for my goals, using the page as a mirror to check in on my actions and ensure I follow through on what matters. This practice isn't just about tracking responsibility\u2014it's also a way to sort out my feelings, mapping emotional clarity over time and distinguishing the subtle signals that guide me. As I revisit and revise my goals, I'm not only constructing self-feedback loops but also engaging in fictional world development, imagining alternate possibilities and exploring how different choices might shape my path. In this way, journaling becomes both a tool for staying on task and a creative space where I can think through what could be."
+    },
+    {
+      "node_id": 101,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Notes on a Difficult Conversation",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        104,
+        108,
+        110,
+        119
+      ],
+      "body": "Navigating a difficult conversation often leaves me tangled in emotional dissonance, where my internal responses feel out of sync, as if I'm being pulled in conflicting directions by emotions that don't match up. In the aftermath, I find myself turning to journaling\u2014not just to process the immediate feelings, but to engage in prospective goal mapping, imagining where I want to go and laying out future steps with deliberate intention. Alongside this, I make a conscious effort to preserve sensory memory, noting the textures, sounds, and even the lingering scent of the moment, because these details anchor the experience in a way that pure emotion alone cannot. By documenting both the emotional complexity and the sensory context, I create a fuller, more grounded record that helps me move forward with clarity."
+    },
+    {
+      "node_id": 102,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Thoughts After a Long Run",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        100,
+        104,
+        106,
+        111,
+        118
+      ],
+      "body": "After a long run, the mind naturally gravitates toward contextual memory framing\u2014recalling not just what happened, but where, when, and how the surroundings shaped the experience. There's a quiet storytelling framework that emerges as I piece together the sequence of events, giving shape to the scattered moments through chronological storytelling and journaling narrative coherence. This process also invites a subtle task hierarchy mapping, as I reflect on what matters most\u2014whether it's recovery, future training goals, or even the small joys noticed along the way. The act of writing becomes a self-feedback loop construction, allowing me to revisit my performance, assess where I succeeded or fell short, and reframe my goals with renewed clarity and purpose."
+    },
+    {
+      "node_id": 103,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Reflections on a Milestone Birthday",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        104,
+        108,
+        111,
+        113,
+        119
+      ],
+      "body": "Turning 30 felt like a natural moment to pause and reflect, not just on where I\u2019ve been, but on how I\u2019ve been tracking my journey through journaling. I\u2019ve long used milestone documentation as a way to keep tabs on my growth\u2014whether through journal-based progress monitoring or goal trajectory analysis. It\u2019s fascinating how visualizing goal progress in journals has made my achievements more tangible, like drawing out how far I've come or using pictures to track my goals. Yet, alongside these structured reflections, there's the more fragmented side of memory\u2014those moments of discontinuous memory recording, where I note bits and pieces of what I remember now, mapping out the gaps as much as the filled-in parts. And then there are the lingering unresolved feelings, the emotional residue that persists even after events have passed, quietly shaping my self-directed progress evaluation. It\u2019s in these quiet spaces between structured reviews and disjointed recollections that I find a fuller picture of who I am and where I\u2019m headed."
+    },
+    {
+      "node_id": 104,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "An Index of Personal Journal Themes",
+      "role_type": "MOC",
+      "is_moc": true,
+      "degree": 19,
+      "neighbors": [
+        100,
+        101,
+        102,
+        103,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "body": "Personal journaling is a deeply introspective practice that serves as both a mirror and a compass for the self. It encompasses a wide range of forms, from traditional handwritten entries to digital logs and visual journals, each offering unique ways to explore thoughts, emotions, and experiences. At its core, journaling is about reflection, helping individuals process complex feelings, track personal growth, and make sense of life's challenges. It often intersects with self-care, mindfulness, and creative expression, providing an outlet for unfiltered honesty and a space for planning and goal-setting. Through consistent engagement, journaling can enhance self-awareness, foster resilience, and create a lasting record of one's journey through time."
+    },
+    {
+      "node_id": 105,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "A Week of Bad Sleep",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        104,
+        112,
+        115
+      ],
+      "body": "This week, sleep felt like a distant memory, and yet, in the midst of that exhaustion, I found unexpected clarity through journaling. As I documented each day's struggles and small victories, I noticed how writing about goal accomplishment became a kind of balm\u2014marking when I've reached a goal or noting what I've achieved offered a sense of grounding that sleep had failed to provide. At the same time, I began seeing a recurring thought motif: the tension between pushing forward and needing rest. Spotting patterns in my thinking helped me understand how my fatigue was influencing my mindset, and in turn, how acknowledging my wins in writing could serve as both a ritual and a reminder that even in a week of bad sleep, progress still happened."
+    },
+    {
+      "node_id": 106,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Rethinking a Friendship That Faded",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 6,
+      "neighbors": [
+        102,
+        104,
+        108,
+        114,
+        115,
+        117
+      ],
+      "body": "Rethinking a friendship that faded can be deeply illuminating when approached through the lens of journaling, where goal re-evaluation and iterative refinement become tools for understanding personal growth and shifting priorities. By engaging in chronological memory mapping\u2014organizing events in time order and noting when things happened\u2014individuals can trace the evolution of their relationships alongside their own changing goals and values. Contextual memory framing further enriches this process by embedding experiences within their environmental and situational contexts, helping to clarify how external factors influenced the trajectory of the friendship. Emotional motif identification emerges naturally as recurring emotional themes surface through pattern detection in journaling, revealing emotional loops that may have contributed to the relationship's decline. Ultimately, chronological storytelling in writing allows for a structured, time-ordered reflection that not only clarifies past decisions but also provides a foundation for adjusting future goals and expectations."
+    },
+    {
+      "node_id": 107,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Journal Entry After the Move",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        104,
+        114
+      ],
+      "body": "Sitting here in the new space, I find myself reflecting on how much of who I was has carried over into who I am now. There's a quiet effort to synchronize past and present self, to ensure that the values I held before still resonate with the choices I'm making today. It's not just about remembering old habits or routines, but about checking if my current actions align with the person I used to be. Am I still the same person, or have I drifted away? This move has become a mirror, revealing whether I'm staying true to myself over time or if there's a growing gap between who I was and who I've become."
+    },
+    {
+      "node_id": 108,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Sunday Evening Worries About Work",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        101,
+        103,
+        104,
+        106,
+        115
+      ],
+      "body": "There\u2019s a strange emotional dissonance that creeps in on Sunday evenings, as the quiet of the day gives way to the looming presence of work. I find myself feeling pulled in different emotional directions\u2014part of me eager to dive into the week, another part dreading the weight of tasks yet undone. In these moments, I turn to my journal, where goal re-evaluation becomes a lifeline, allowing me to tweak what I want to achieve and ensure my ambitions still align with who I am. Through this iterative process, I also engage in benchmarking personal growth, comparing past and present to see how far I've come, and using visualizing goal progress in journals to make my journey more tangible. The act of drawing out how far I've come helps bring clarity to the confusion, offering a sense of direction amid the mixed emotional reactions that Sunday evenings so often stir."
+    },
+    {
+      "node_id": 109,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Gratitude List for a Hard Month",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        104,
+        111,
+        113,
+        114
+      ],
+      "body": "This month, keeping a gratitude list became more than just a routine\u2014it turned into a space for cathartic emotional expression, where I could release built-up tension and let pent-up feelings flow out in the safety of my journal. Amidst the challenges, writing down what I was grateful for didn\u2019t just offer relief; it also served as written motivation reinforcement, reminding me of why I kept going even when the days felt heavy. The same entries that emptied emotional space and brought a sense of release also helped me recognize repeating emotional cycles\u2014patterns that kept resurfacing, yet now I had a tool to break them with each note I wrote, using words not just to process but to push myself forward."
+    },
+    {
+      "node_id": 110,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Notes from a Long Train Ride",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        100,
+        101,
+        104,
+        112
+      ],
+      "body": "The book *Notes from a Long Train Ride* explores the intricate interplay between emotional ambiguity and intentional future planning, revealing how journaling can serve as both a mirror and a compass. It describes the experience of sitting with unclear emotional states\u2014those tangled, confusing feelings that resist simple labels\u2014as a necessary part of understanding oneself more deeply. At the same time, it emphasizes how writing can help map out prospective goals, offering a structured way to think about what's next and lay out future steps with clarity. By weaving these two elements together, the book suggests that journaling isn't just about reflecting on the past or planning for the future, but also about holding oneself accountable in the present\u2014using written reflection as a tool to stay honest, track progress, and ensure that intentions translate into action."
+    },
+    {
+      "node_id": 111,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Processing a Disagreement with Family",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        102,
+        103,
+        104,
+        109,
+        117
+      ],
+      "body": "Processing a disagreement with family often involves navigating the tangled web of lingering unresolved feelings, where emotions don\u2019t let go easily and continue to echo long after the initial conflict has faded. In these moments, turning to journaling becomes more than just an outlet\u2014it becomes a deliberate act of emotional self-clarity, a way to map out the internal landscape of my feelings with precision and to notice how they shift and settle over time. By constructing a storytelling framework within my journal, I create a sequential narrative that helps me make sense of what happened, linking past and present in a coherent flow that brings clarity to otherwise chaotic emotions. This practice isn\u2019t just about reflection; it\u2019s also about reinforcement\u2014using writing as a motivator to remind myself why I\u2019m doing this, to keep myself inspired through notes that affirm my goals and push me forward, even when the path feels uncertain."
+    },
+    {
+      "node_id": 112,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Late Night Thoughts on Ambition",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        100,
+        104,
+        105,
+        110
+      ],
+      "body": "Late night reflections on ambition often reveal a tangled web of ambiguous emotional states\u2014unclear, mixed, and sometimes confusing feelings that don\u2019t easily fit into familiar categories. In these quiet hours, the mind turns inward, and the process of clarifying internal emotional states becomes both necessary and revealing, as unresolved feelings surface and demand attention. Amid this introspection, a recurring thought motif identification emerges: certain ideas about ambition keep resurfacing, pointing to deeper, unresolved tensions between desire and doubt, effort and exhaustion. These patterns in thinking offer a chance to sort out the emotional layers, to pinpoint what\u2019s really going on inside, and to map the journey from confusion to clarity over time."
+    },
+    {
+      "node_id": 113,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "A Letter I Will Never Send",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        103,
+        104,
+        109,
+        115
+      ],
+      "body": "There\u2019s something oddly comforting in the idea of a letter I\u2019ll never send \u2014 a silent conversation with myself, unburdened by expectation or reply. It feels like milestone documentation, a way to track how far I\u2019ve come without the pressure of sharing it with anyone. I write not for an audience, but as a journal-based progress monitoring tool, a means of checking in on my goals and seeing how I\u2019m doing over time. In these reflections, I often leave memory recall cues \u2014 little prompts scattered throughout, like retrieval point documentation, to help me revisit thoughts or decisions later. And yet, beneath it all, there are repeating emotional cycles that keep resurfacing, familiar emotional patterns that seem to echo through my pages, as if trying to remind me of something I\u2019ve yet to fully understand."
+    },
+    {
+      "node_id": 114,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Reflections on Slowing Down This Year",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        104,
+        106,
+        107,
+        109,
+        118
+      ],
+      "body": "This year, I've found a quiet rhythm in slowing down, where the act of writing has become more than just recording\u2014it's a form of emotional release, a way to let pent-up feelings flow out and make space for clarity. As I write, I'm not just emptying my mind; I'm synchronizing my past and present self, checking if the person I am now still aligns with who I was, ensuring that my values haven't shifted too far from the core that once guided me. Through this process, I've come to see how my emotions drive my goals, how certain feelings push me toward specific aspirations, and how tracking these emotional underpinnings helps me stay connected to what truly matters. By arranging my reflections in chronological order, I'm not just telling a story\u2014I'm weaving together the threads of my identity, making sense of where I've been and where I'm going."
+    },
+    {
+      "node_id": 115,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Trying to Sit with Boredom",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 6,
+      "neighbors": [
+        104,
+        105,
+        106,
+        108,
+        113,
+        118
+      ],
+      "body": "Trying to sit with boredom has led me to revisit old feelings and think about how I felt before, as I trace the contours of my emotional landscape through retrospective emotional analysis. In doing so, I've found myself organizing memories by when they occurred, using chronological memory mapping to note events in the order they happened and writing down memories with dates, which helps me see how I've changed over time. These reflections are often prompted by memory recall cues\u2014leaving hints to jog my memory or writing notes to remember things later\u2014that lead me back to moments I once thought were forgotten. As I compare past and present, I notice how things have shifted, and in those quiet stretches of boredom, I find space to celebrate goal completion through journaling, marking when I've reached a goal and taking note of what I've achieved, which in turn fuels my sense of progress and purpose."
+    },
+    {
+      "node_id": 116,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Notes on Starting Therapy Again",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 2,
+      "neighbors": [
+        104,
+        117
+      ],
+      "body": "Starting therapy again feels like re-entering a familiar space with new eyes, and one of the things I'm focusing on is building reflective feedback mechanisms that help me stay aware of my emotional and mental landscape. It's about constructing self-assessment cycles that allow me to pause, look back, and see where I've grown or perhaps stumbled. I'm trying to design iterative self-evaluation practices that aren't just occasional check-ins but part of a daily rhythm. This includes forming recursive self-reflection habits and setting up self-correction pathways that help me adjust course when needed. The goal is to make sure I check in on myself regularly, not out of obligation but as a natural part of living intentionally, creating a loop where I can improve and keep learning about myself in a continuous, gentle way."
+    },
+    {
+      "node_id": 117,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Struggling to Hold My Attention Lately",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 5,
+      "neighbors": [
+        100,
+        104,
+        106,
+        111,
+        116
+      ],
+      "body": "The struggle to hold attention lately has led me to explore methods of building reflective feedback mechanisms and constructing self-assessment cycles, which help in designing iterative self-evaluation and forming recursive self-reflection. By setting up self-correction pathways and making sure I check in on myself regularly, I aim to create a loop where I can improve and figure out how to keep getting better. Alongside this, emotional motif identification has become essential\u2014spotting recurring emotional themes and tracking emotional repetition helps in noticing when feelings come up again and understanding the emotional loops that shape my internal state. Through emotional self-clarity and precise emotional identification, I\u2019m learning to map my internal emotional states more accurately, while also using fictional world development in journaling to explore alternate possibilities and think through what could happen, offering a creative outlet that complements my efforts to stay self-aware and engaged."
+    },
+    {
+      "node_id": 118,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Intentional Practices for Managing Daily Stress",
+      "role_type": "Fleeting",
+      "is_moc": false,
+      "degree": 4,
+      "neighbors": [
+        102,
+        104,
+        114,
+        115
+      ],
+      "body": "There\u2019s a quiet rhythm to managing daily stress that emerges when I take time to revisit old feelings, to look back on how I once navigated emotional highs and lows\u2014this kind of historical emotional reflection helps me understand what triggers my stress and what soothes it. Alongside this, I\u2019ve started using journal-based task prioritization, mapping out my goals and figuring out what to tackle first by organizing tasks by importance, which in turn helps me focus on what truly matters. What\u2019s interesting is how these two practices connect: when I check in on past emotions, I often uncover the emotional drivers behind my current goals, seeing how my mood affects what I aim for and how my feelings shape the targets I set, making the whole process of goal pursuit more intentional and aligned with my inner landscape."
+    },
+    {
+      "node_id": 119,
+      "community_id": 5,
+      "community_topic": "Personal / journaling",
+      "title": "Smoothing a Messy Period Into a Story",
+      "role_type": "Resource",
+      "is_moc": false,
+      "degree": 3,
+      "neighbors": [
+        101,
+        103,
+        104
+      ],
+      "body": "Smoothing a messy period into a story involves weaving together sensory memory preservation with discontinuous memory recording, allowing the fragmented nature of recollection to shape a more authentic narrative. By archiving sensory impressions\u2014capturing the feel of moments, the smell of air, or the texture of experiences\u2014one grounds the story in tangible details that evoke emotional resonance. At the same time, embracing incomplete memory tracking and noting bits and pieces of memories allows for a more flexible and honest portrayal of events, where gaps and disjointed recollections become part of the storytelling process rather than obstacles. This approach turns the act of writing into a journey of rediscovery, where documenting sensory experiences and mapping fragmented recollections help reconstruct a coherent yet nuanced account of time."
+    }
+  ],
+  "wording": "same",
+  "generation_params": {
+    "model": "qwen3:14b",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "num_predict": 350,
+    "thinking": false,
+    "min_words": 60,
+    "base_seed": 42,
+    "seed_formula": "base_seed + (attempt - 1)",
+    "first_attempts": 6,
+    "extension_attempts": 15,
+    "schedule": "up to 6 attempts (seeds 42-47), then up to 15 more (seeds 48-62) for a note still failing, stopping at the first attempt that passes",
+    "fallback": "a note that never passes keeps the best of its first 6 attempts by score_attempt, never one over the word-piece limit; if all of those are over it, the best admissible attempt of the extension"
+  },
+  "concept_assignment": {
+    "source_pool": "evaluation/output/concepts_pool.json",
+    "source_edge_concepts": "evaluation/output/edge_concepts.json",
+    "assignment": {
+      "base_seed": 42,
+      "edge_types_assigned": [
+        "intra"
+      ],
+      "order": "intra links sorted by (source, target); usable concepts sorted by concept_id then shuffled",
+      "rng_seed_formula": "base_seed + community_id",
+      "side_draw": "random.Random(...).choice((source, target)) picks the high note, per link in link order",
+      "side_rng_seed_formula": "base_seed + 1000 + community_id",
+      "sides": "each link's notes get different sides of its concept: in the different-wording mode the 'high' note is prompted with vocab_high and gated on anchors_high, the 'low' note with vocab_low and anchors_low; the same-wording mode ignores sides"
+    },
+    "node_concepts": {
+      "0": [
+        "0-24",
+        "0-25",
+        "0-t1-05"
+      ],
+      "1": [
+        "0-10",
+        "0-11",
+        "0-22"
+      ],
+      "10": [
+        "0-05",
+        "0-10",
+        "0-24",
+        "0-t1-15"
+      ],
+      "100": [
+        "5-10",
+        "5-19",
+        "5-t4-03",
+        "5-t5-03"
+      ],
+      "101": [
+        "5-03",
+        "5-07",
+        "5-12"
+      ],
+      "102": [
+        "5-13",
+        "5-21",
+        "5-t1-06",
+        "5-t4-03"
+      ],
+      "103": [
+        "5-06",
+        "5-15",
+        "5-t1-02",
+        "5-t1-09"
+      ],
+      "105": [
+        "5-t1-10",
+        "5-t5-05"
+      ],
+      "106": [
+        "5-08",
+        "5-11",
+        "5-13",
+        "5-24",
+        "5-t5-02"
+      ],
+      "107": [
+        "5-18"
+      ],
+      "108": [
+        "5-03",
+        "5-08",
+        "5-16",
+        "5-t1-09"
+      ],
+      "109": [
+        "5-04",
+        "5-09",
+        "5-t1-04"
+      ],
+      "11": [
+        "0-19",
+        "0-t1-09",
+        "0-t2-03",
+        "0-t3-01"
+      ],
+      "110": [
+        "5-01",
+        "5-07",
+        "5-10"
+      ],
+      "111": [
+        "5-09",
+        "5-21",
+        "5-t1-02",
+        "5-t4-04"
+      ],
+      "112": [
+        "5-01",
+        "5-19",
+        "5-t5-05"
+      ],
+      "113": [
+        "5-06",
+        "5-14",
+        "5-t1-04"
+      ],
+      "114": [
+        "5-04",
+        "5-18",
+        "5-t1-07",
+        "5-t5-02"
+      ],
+      "115": [
+        "5-02",
+        "5-11",
+        "5-14",
+        "5-16",
+        "5-t1-10"
+      ],
+      "116": [
+        "5-20"
+      ],
+      "117": [
+        "5-20",
+        "5-24",
+        "5-t4-04",
+        "5-t5-03"
+      ],
+      "118": [
+        "5-02",
+        "5-t1-06",
+        "5-t1-07"
+      ],
+      "119": [
+        "5-12",
+        "5-15"
+      ],
+      "12": [
+        "0-13",
+        "0-t1-07",
+        "0-t2-03"
+      ],
+      "13": [
+        "0-25",
+        "0-t3-04"
+      ],
+      "14": [
+        "0-12",
+        "0-t1-04",
+        "0-t1-08",
+        "0-t3-04"
+      ],
+      "15": [
+        "0-t1-02",
+        "0-t1-12"
+      ],
+      "16": [
+        "0-t1-07",
+        "0-t1-08"
+      ],
+      "17": [
+        "0-04"
+      ],
+      "18": [
+        "0-19"
+      ],
+      "19": [
+        "0-t1-12"
+      ],
+      "2": [
+        "0-11",
+        "0-13",
+        "0-t1-05",
+        "0-t1-06",
+        "0-t1-15"
+      ],
+      "20": [
+        "1-21"
+      ],
+      "21": [
+        "1-11"
+      ],
+      "22": [
+        "1-06",
+        "1-08"
+      ],
+      "23": [
+        "1-09",
+        "1-27"
+      ],
+      "24": [
+        "1-05",
+        "1-18",
+        "1-t1-03"
+      ],
+      "25": [
+        "1-08",
+        "1-28"
+      ],
+      "26": [
+        "1-02",
+        "1-07",
+        "1-24",
+        "1-28"
+      ],
+      "27": [
+        "1-07",
+        "1-13",
+        "1-21",
+        "1-t1-02",
+        "1-t1-05"
+      ],
+      "28": [
+        "1-29"
+      ],
+      "29": [
+        "1-t1-02"
+      ],
+      "3": [
+        "0-04"
+      ],
+      "30": [
+        "1-06",
+        "1-t1-05"
+      ],
+      "31": [
+        "1-09"
+      ],
+      "32": [
+        "1-t1-01",
+        "1-t1-04"
+      ],
+      "33": [
+        "1-05",
+        "1-t1-01"
+      ],
+      "34": [
+        "1-24"
+      ],
+      "35": [
+        "1-02",
+        "1-27"
+      ],
+      "36": [
+        "1-11"
+      ],
+      "38": [
+        "1-13",
+        "1-29",
+        "1-t1-03",
+        "1-t1-04"
+      ],
+      "39": [
+        "1-18"
+      ],
+      "40": [
+        "2-23",
+        "2-t1-05"
+      ],
+      "41": [
+        "2-07",
+        "2-14"
+      ],
+      "42": [
+        "2-18",
+        "2-21",
+        "2-24"
+      ],
+      "43": [
+        "2-21"
+      ],
+      "44": [
+        "2-09",
+        "2-16"
+      ],
+      "45": [
+        "2-15",
+        "2-23"
+      ],
+      "46": [
+        "2-03",
+        "2-20"
+      ],
+      "47": [
+        "2-02",
+        "2-03",
+        "2-05",
+        "2-14",
+        "2-22"
+      ],
+      "48": [
+        "2-15",
+        "2-t1-02"
+      ],
+      "49": [
+        "2-11",
+        "2-t1-02"
+      ],
+      "5": [
+        "0-05",
+        "0-t1-02",
+        "0-t1-11",
+        "0-t3-01"
+      ],
+      "50": [
+        "2-11",
+        "2-25",
+        "2-t1-01"
+      ],
+      "52": [
+        "2-25",
+        "2-29"
+      ],
+      "53": [
+        "2-05",
+        "2-06",
+        "2-16",
+        "2-17",
+        "2-t1-05"
+      ],
+      "54": [
+        "2-24",
+        "2-t1-01"
+      ],
+      "55": [
+        "2-17",
+        "2-22"
+      ],
+      "56": [
+        "2-07",
+        "2-26"
+      ],
+      "57": [
+        "2-26"
+      ],
+      "58": [
+        "2-02",
+        "2-09",
+        "2-29"
+      ],
+      "59": [
+        "2-06",
+        "2-18",
+        "2-20"
+      ],
+      "6": [
+        "0-12"
+      ],
+      "60": [
+        "3-08",
+        "3-18"
+      ],
+      "61": [
+        "3-15",
+        "3-21",
+        "3-t1-01"
+      ],
+      "62": [
+        "3-06",
+        "3-25"
+      ],
+      "63": [
+        "3-16",
+        "3-t1-04"
+      ],
+      "64": [
+        "3-07",
+        "3-20"
+      ],
+      "66": [
+        "3-22",
+        "3-t1-10"
+      ],
+      "68": [
+        "3-13",
+        "3-15"
+      ],
+      "69": [
+        "3-05",
+        "3-14",
+        "3-t1-07"
+      ],
+      "7": [
+        "0-t1-06"
+      ],
+      "70": [
+        "3-16",
+        "3-21",
+        "3-t1-02"
+      ],
+      "71": [
+        "3-02",
+        "3-14",
+        "3-18"
+      ],
+      "72": [
+        "3-23"
+      ],
+      "73": [
+        "3-02",
+        "3-20",
+        "3-t1-02"
+      ],
+      "74": [
+        "3-25",
+        "3-t1-04"
+      ],
+      "75": [
+        "3-13",
+        "3-23"
+      ],
+      "76": [
+        "3-06"
+      ],
+      "77": [
+        "3-08",
+        "3-t1-07"
+      ],
+      "78": [
+        "3-05",
+        "3-07",
+        "3-22",
+        "3-t1-01"
+      ],
+      "79": [
+        "3-t1-10"
+      ],
+      "80": [
+        "4-09",
+        "4-27"
+      ],
+      "82": [
+        "4-14",
+        "4-30"
+      ],
+      "83": [
+        "4-t1-02"
+      ],
+      "86": [
+        "4-04",
+        "4-16",
+        "4-28"
+      ],
+      "87": [
+        "4-06",
+        "4-14",
+        "4-23"
+      ],
+      "88": [
+        "4-28"
+      ],
+      "89": [
+        "4-08"
+      ],
+      "9": [
+        "0-22",
+        "0-t1-04",
+        "0-t1-09",
+        "0-t1-11"
+      ],
+      "90": [
+        "4-23"
+      ],
+      "92": [
+        "4-04",
+        "4-07",
+        "4-09",
+        "4-t1-02"
+      ],
+      "93": [
+        "4-20"
+      ],
+      "94": [
+        "4-06",
+        "4-20"
+      ],
+      "95": [
+        "4-12",
+        "4-13"
+      ],
+      "96": [
+        "4-07",
+        "4-27"
+      ],
+      "97": [
+        "4-13",
+        "4-16"
+      ],
+      "99": [
+        "4-08",
+        "4-12",
+        "4-30"
+      ]
+    }
+  },
+  "generation_log": {
+    "aggregate_retry_rate": 0.38333333333333336,
+    "cap_hits": [],
+    "extended_node_ids": [
+      87
+    ],
+    "title_leak_rejections": 0,
+    "rejections_by_reason": {
+      "concept_missing": 64,
+      "too_long_wordpieces": 1
+    },
+    "per_node_attempts": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1,
+      "25": 1,
+      "26": 1,
+      "27": 4,
+      "28": 1,
+      "29": 1,
+      "30": 1,
+      "31": 1,
+      "32": 1,
+      "33": 1,
+      "34": 1,
+      "35": 1,
+      "36": 1,
+      "37": 1,
+      "38": 1,
+      "39": 1,
+      "40": 1,
+      "41": 1,
+      "42": 1,
+      "43": 1,
+      "44": 1,
+      "45": 1,
+      "46": 1,
+      "47": 1,
+      "48": 1,
+      "49": 1,
+      "50": 3,
+      "51": 1,
+      "52": 1,
+      "53": 1,
+      "54": 2,
+      "55": 1,
+      "56": 1,
+      "57": 1,
+      "58": 1,
+      "59": 1,
+      "60": 1,
+      "61": 1,
+      "62": 1,
+      "63": 1,
+      "64": 1,
+      "65": 1,
+      "66": 1,
+      "67": 1,
+      "68": 3,
+      "69": 1,
+      "70": 1,
+      "71": 1,
+      "72": 1,
+      "73": 1,
+      "74": 1,
+      "75": 1,
+      "76": 1,
+      "77": 1,
+      "78": 1,
+      "79": 1,
+      "80": 1,
+      "81": 1,
+      "82": 1,
+      "83": 1,
+      "84": 1,
+      "85": 1,
+      "86": 1,
+      "87": 14,
+      "88": 1,
+      "89": 1,
+      "90": 1,
+      "91": 1,
+      "92": 6,
+      "93": 1,
+      "94": 1,
+      "95": 1,
+      "96": 1,
+      "97": 2,
+      "98": 1,
+      "99": 2,
+      "100": 1,
+      "101": 2,
+      "102": 2,
+      "103": 1,
+      "104": 1,
+      "105": 2,
+      "106": 5,
+      "107": 2,
+      "108": 1,
+      "109": 1,
+      "110": 2,
+      "111": 1,
+      "112": 1,
+      "113": 1,
+      "114": 5,
+      "115": 5,
+      "116": 1,
+      "117": 1,
+      "118": 1,
+      "119": 1
+    },
+    "missing_concepts": {},
+    "total_missing_concepts": 0,
+    "max_wordpiece_count": 250,
+    "wordpiece_limit": 256,
+    "prompts_sha256": "45c5b3ef627b846f45a5d5ac97d57d245d875f2be28c849e22c3af0418719a2c",
+    "metrics": {
+      "name_echo_hits": 9,
+      "name_echo_total": 262,
+      "name_echo_rate": 0.03435114503816794,
+      "names_still_echoed": {
+        "Deontological Duty": 2,
+        "Consequentialist Evaluation": 2,
+        "Moral Relativism": 2,
+        "Logical Validity": 2,
+        "Argument Structure": 1
+      },
+      "concepts_assigned": 262,
+      "concepts_expressed": 262,
+      "concepts_expressed_rate": 1.0,
+      "jaccard_linked": 0.1576569493329258,
+      "jaccard_unlinked": 0.09022595850529332,
+      "jaccard_ratio": 1.7473568798238532,
+      "n_linked_pairs": 131,
+      "n_unlinked_pairs": 1009,
+      "corr_k_wordcount": 0.5909450237060461,
+      "edges_with_concept_in_both_endpoints": 131,
+      "edges_with_concept_in_one_endpoint": 0,
+      "edges_with_concept_in_neither_endpoint": 0,
+      "concepts_satisfied_only_by_single_stem_anchor": 0,
+      "single_stem_only": [],
+      "per_community": {
+        "0": {
+          "concepts_assigned": 46,
+          "concepts_expressed": 46,
+          "concepts_expressed_rate": 1.0,
+          "n_linked_pairs": 23,
+          "n_unlinked_pairs": 167,
+          "jaccard_linked": 0.16780088284967495,
+          "jaccard_unlinked": 0.08850420072918679,
+          "jaccard_ratio": 1.8959651798125083,
+          "n_capped": 0,
+          "max_wordpiece_count": 250
+        },
+        "1": {
+          "concepts_assigned": 38,
+          "concepts_expressed": 38,
+          "concepts_expressed_rate": 1.0,
+          "n_linked_pairs": 19,
+          "n_unlinked_pairs": 171,
+          "jaccard_linked": 0.17337911096775235,
+          "jaccard_unlinked": 0.0958514638044225,
+          "jaccard_ratio": 1.8088311235550771,
+          "n_capped": 0,
+          "max_wordpiece_count": 214
+        },
+        "2": {
+          "concepts_assigned": 46,
+          "concepts_expressed": 46,
+          "concepts_expressed_rate": 1.0,
+          "n_linked_pairs": 23,
+          "n_unlinked_pairs": 167,
+          "jaccard_linked": 0.14139823157782444,
+          "jaccard_unlinked": 0.08489801260127056,
+          "jaccard_ratio": 1.6655069682480215,
+          "n_capped": 0,
+          "max_wordpiece_count": 232
+        },
+        "3": {
+          "concepts_assigned": 40,
+          "concepts_expressed": 40,
+          "concepts_expressed_rate": 1.0,
+          "n_linked_pairs": 20,
+          "n_unlinked_pairs": 170,
+          "jaccard_linked": 0.15536556025442147,
+          "jaccard_unlinked": 0.08962992365685352,
+          "jaccard_ratio": 1.7334117213938016,
+          "n_capped": 0,
+          "max_wordpiece_count": 209
+        },
+        "4": {
+          "concepts_assigned": 30,
+          "concepts_expressed": 30,
+          "concepts_expressed_rate": 1.0,
+          "n_linked_pairs": 15,
+          "n_unlinked_pairs": 175,
+          "jaccard_linked": 0.16024740335762355,
+          "jaccard_unlinked": 0.0839537547544391,
+          "jaccard_ratio": 1.908758027873082,
+          "n_capped": 0,
+          "max_wordpiece_count": 223
+        },
+        "5": {
+          "concepts_assigned": 62,
+          "concepts_expressed": 62,
+          "concepts_expressed_rate": 1.0,
+          "n_linked_pairs": 31,
+          "n_unlinked_pairs": 159,
+          "jaccard_linked": 0.15278243119163598,
+          "jaccard_unlinked": 0.099120931392493,
+          "jaccard_ratio": 1.5413740472903492,
+          "n_capped": 0,
+          "max_wordpiece_count": 223
+        }
+      }
+    }
+  }
+}

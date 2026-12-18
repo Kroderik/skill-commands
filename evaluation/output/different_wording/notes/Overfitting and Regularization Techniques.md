@@ -1,0 +1,8 @@
+---
+role: "Resource"
+community_id: 0
+community_topic: "Machine learning"
+node_id: 2
+---
+
+Overfitting occurs when a machine learning model captures the noise in training data rather than the underlying patterns, leading to poor generalization on unseen data. Regularization techniques help mitigate this by imposing constraints that encourage simpler models. The number of layers and nodes per layer directly influence a model's capacity—increasing network depth or expanding layer size can enhance representational power but risks overfitting if not balanced with simplicity. Introducing nonlinear transformations through activation functions allows the model to learn complex patterns while avoiding flat regions that hinder gradient flow. Techniques like dropout and weight decay act as regularizers by limiting the model’s reliance on any single feature or pathway. Additionally, methods such as stochastic gradient descent with momentum or optimization strategies that do not rely on calculating slopes—like evolutionary algorithms—can help find good solutions without getting trapped in local minima. The effectiveness of these approaches is often measured by how well the model performs on test data compared to training data, highlighting the gap between what the model learns and its ability to adapt to new scenarios. By carefully chaining transformations through layer stacking and building from nonlinear steps, models can achieve a balance between complexity and generalization, ensuring they handle unseen data effectively.

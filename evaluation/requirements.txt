@@ -1,0 +1,27 @@
+# Minimal, hand-curated dependency list for the evaluation pipeline (evaluation/).
+#
+# Every third-party package a Python file in evaluation/ imports directly, pinned to the
+# versions used to produce the committed results (evaluation/output/*_wording/results.json).
+# For the exact, fully-resolved environment (all transitive dependencies + build strings),
+# see evaluation/environment.yml.
+#
+# Python 3.11 (developed on 3.11.15), conda env named "thesis".
+#
+# Note: `torch` and `sentence-transformers` pull large transitive dependencies. The torch
+# build actually used here is a CPU build (torch 2.13.0+cpu) — the local build variant is
+# captured in environment.yml. `ollama` also requires a running local Ollama server with
+# qwen3:14b pulled (note and concept generation only); it is not needed to reproduce the
+# retrieval results from the committed notes. `scipy` and `transformers` are imported only
+# by evaluation/runtime_equivalence/.
+
+httpx==0.28.1
+matplotlib==3.11.0
+networkx==3.6.1
+numpy==2.4.6
+ollama==0.6.2
+rank-bm25==0.2.2
+scipy==1.17.1
+sentence-transformers==5.6.0
+snowballstemmer==3.1.1
+torch==2.13.0
+transformers==5.14.1

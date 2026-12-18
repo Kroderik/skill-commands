@@ -1,0 +1,1154 @@
+{
+  "status": "OK",
+  "provenance_check": {
+    "ok": true,
+    "diffs": {}
+  },
+  "hash_check": {
+    "ok": true,
+    "n_checked": 120,
+    "mismatches": []
+  },
+  "self_check": {
+    "ok": true,
+    "fields": [
+      {
+        "field": "vector_agreement.min",
+        "fresh": 0.9858298235920085,
+        "baseline": 0.9858298235920085,
+        "match": true
+      },
+      {
+        "field": "vector_agreement.mean",
+        "fresh": 0.992763564502059,
+        "baseline": 0.992763564502059,
+        "match": true
+      },
+      {
+        "field": "vector_agreement.median",
+        "fresh": 0.9929616320164085,
+        "baseline": 0.9929616320164085,
+        "match": true
+      },
+      {
+        "field": "vector_agreement.max",
+        "fresh": 0.9954796077196245,
+        "baseline": 0.9954796077196245,
+        "match": true
+      },
+      {
+        "field": "ranking_agreement.top5_identical_count",
+        "fresh": 77,
+        "baseline": 77,
+        "match": true
+      },
+      {
+        "field": "ranking_agreement.rank1_differs_count",
+        "fresh": 12,
+        "baseline": 12,
+        "match": true
+      },
+      {
+        "field": "ranking_agreement.spearman.mean",
+        "fresh": 0.9928485970659452,
+        "baseline": 0.9928485970659452,
+        "match": true
+      },
+      {
+        "field": "ranking_agreement.kendall.mean",
+        "fresh": 0.937300004747662,
+        "baseline": 0.937300004747662,
+        "match": true
+      }
+    ]
+  },
+  "comparisons": {
+    "A_vs_C_runtime_alone": {
+      "vector_agreement": {
+        "min": 0.9999999999993108,
+        "mean": 0.9999999999997115,
+        "median": 0.9999999999997293,
+        "max": 0.9999999999998828
+      },
+      "ranking_agreement": {
+        "spearman": {
+          "min": 1.0,
+          "mean": 1.0,
+          "median": 1.0
+        },
+        "kendall": {
+          "min": 1.0,
+          "mean": 1.0,
+          "median": 1.0
+        },
+        "top5_overlap_distribution": {
+          "5": 120
+        },
+        "top10_overlap_distribution": {
+          "10": 120
+        },
+        "rank1_differs_count": 0,
+        "rank1_differs_fraction": 0.0,
+        "top5_identical_count": 120,
+        "top5_identical_fraction": 1.0,
+        "mean_top5_overlap": 5.0,
+        "n_queries": 120
+      },
+      "worst_cases": [
+        {
+          "node_id": 0,
+          "title": "Gradient Descent and Loss Landscapes",
+          "top5_overlap": 5,
+          "top10_overlap": 10,
+          "spearman": 1.0,
+          "kendall": 1.0,
+          "x_top5": [
+            {
+              "node_id": 16,
+              "title": "Versioning Model Checkpoints Across Training Runs",
+              "score": 0.5143318344643545
+            },
+            {
+              "node_id": 8,
+              "title": "Backpropagation Through Recurrent Networks",
+              "score": 0.4785303915159442
+            },
+            {
+              "node_id": 15,
+              "title": "Ensemble Methods and Boosting Algorithms",
+              "score": 0.4423335172206515
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.441092517630578
+            },
+            {
+              "node_id": 11,
+              "title": "Transfer Learning in Vision Models",
+              "score": 0.4279449207582774
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 16,
+              "title": "Versioning Model Checkpoints Across Training Runs",
+              "score": 0.5143320054425105
+            },
+            {
+              "node_id": 8,
+              "title": "Backpropagation Through Recurrent Networks",
+              "score": 0.47853035561454965
+            },
+            {
+              "node_id": 15,
+              "title": "Ensemble Methods and Boosting Algorithms",
+              "score": 0.44233359418066764
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.44109233907383094
+            },
+            {
+              "node_id": 11,
+              "title": "Transfer Learning in Vision Models",
+              "score": 0.42794488556514243
+            }
+          ]
+        },
+        {
+          "node_id": 1,
+          "title": "Convolutional Neural Networks for Vision",
+          "top5_overlap": 5,
+          "top10_overlap": 10,
+          "spearman": 1.0,
+          "kendall": 1.0,
+          "x_top5": [
+            {
+              "node_id": 11,
+              "title": "Transfer Learning in Vision Models",
+              "score": 0.5278076040865172
+            },
+            {
+              "node_id": 12,
+              "title": "Memorizing Noise Instead of Real Structure",
+              "score": 0.5127936616608484
+            },
+            {
+              "node_id": 7,
+              "title": "Attention Mechanisms in Transformer Models",
+              "score": 0.4426380327465781
+            },
+            {
+              "node_id": 2,
+              "title": "Overfitting and Regularization Techniques",
+              "score": 0.4422856336409725
+            },
+            {
+              "node_id": 14,
+              "title": "Mapping the Field of Machine Learning",
+              "score": 0.37794134848670036
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 11,
+              "title": "Transfer Learning in Vision Models",
+              "score": 0.5278075829980933
+            },
+            {
+              "node_id": 12,
+              "title": "Memorizing Noise Instead of Real Structure",
+              "score": 0.5127937523957151
+            },
+            {
+              "node_id": 7,
+              "title": "Attention Mechanisms in Transformer Models",
+              "score": 0.44263806155858787
+            },
+            {
+              "node_id": 2,
+              "title": "Overfitting and Regularization Techniques",
+              "score": 0.44228555721199625
+            },
+            {
+              "node_id": 14,
+              "title": "Mapping the Field of Machine Learning",
+              "score": 0.37794133619938985
+            }
+          ]
+        },
+        {
+          "node_id": 2,
+          "title": "Overfitting and Regularization Techniques",
+          "top5_overlap": 5,
+          "top10_overlap": 10,
+          "spearman": 1.0,
+          "kendall": 1.0,
+          "x_top5": [
+            {
+              "node_id": 12,
+              "title": "Memorizing Noise Instead of Real Structure",
+              "score": 0.7859391210850648
+            },
+            {
+              "node_id": 9,
+              "title": "Cross Validation and Model Selection",
+              "score": 0.5467649155243378
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.5132266861099379
+            },
+            {
+              "node_id": 13,
+              "title": "Hyperparameter Tuning with Grid Search",
+              "score": 0.44565577908625875
+            },
+            {
+              "node_id": 1,
+              "title": "Convolutional Neural Networks for Vision",
+              "score": 0.4422856336409725
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 12,
+              "title": "Memorizing Noise Instead of Real Structure",
+              "score": 0.7859395181934363
+            },
+            {
+              "node_id": 9,
+              "title": "Cross Validation and Model Selection",
+              "score": 0.5467650427077086
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.5132267510324036
+            },
+            {
+              "node_id": 13,
+              "title": "Hyperparameter Tuning with Grid Search",
+              "score": 0.44565600429544117
+            },
+            {
+              "node_id": 1,
+              "title": "Convolutional Neural Networks for Vision",
+              "score": 0.44228555721199625
+            }
+          ]
+        },
+        {
+          "node_id": 3,
+          "title": "Interpretability and Accountability in Deep Models",
+          "top5_overlap": 5,
+          "top10_overlap": 10,
+          "spearman": 1.0,
+          "kendall": 1.0,
+          "x_top5": [
+            {
+              "node_id": 50,
+              "title": "Moral Responsibility for Autonomous AI Systems",
+              "score": 0.48976860156454827
+            },
+            {
+              "node_id": 59,
+              "title": "Idealized Models in Philosophy of Science",
+              "score": 0.47599887146824865
+            },
+            {
+              "node_id": 12,
+              "title": "Memorizing Noise Instead of Real Structure",
+              "score": 0.4064136391398558
+            },
+            {
+              "node_id": 11,
+              "title": "Transfer Learning in Vision Models",
+              "score": 0.4007021310912236
+            },
+            {
+              "node_id": 19,
+              "title": "Neural Networks as Models of Cognition",
+              "score": 0.36103171784890303
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 50,
+              "title": "Moral Responsibility for Autonomous AI Systems",
+              "score": 0.48976865453382057
+            },
+            {
+              "node_id": 59,
+              "title": "Idealized Models in Philosophy of Science",
+              "score": 0.47599888350532793
+            },
+            {
+              "node_id": 12,
+              "title": "Memorizing Noise Instead of Real Structure",
+              "score": 0.4064137898423082
+            },
+            {
+              "node_id": 11,
+              "title": "Transfer Learning in Vision Models",
+              "score": 0.4007019798884784
+            },
+            {
+              "node_id": 19,
+              "title": "Neural Networks as Models of Cognition",
+              "score": 0.3610318049965589
+            }
+          ]
+        },
+        {
+          "node_id": 4,
+          "title": "Support Vector Machines in Practice",
+          "top5_overlap": 5,
+          "top10_overlap": 10,
+          "spearman": 1.0,
+          "kendall": 1.0,
+          "x_top5": [
+            {
+              "node_id": 18,
+              "title": "Kernel Methods and the Kernel Trick in SVMs",
+              "score": 0.5194818194557327
+            },
+            {
+              "node_id": 13,
+              "title": "Hyperparameter Tuning with Grid Search",
+              "score": 0.4479838566687138
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.4298237541889448
+            },
+            {
+              "node_id": 27,
+              "title": "Understanding the Linux Kernel and OS Internals",
+              "score": 0.38415841015965846
+            },
+            {
+              "node_id": 2,
+              "title": "Overfitting and Regularization Techniques",
+              "score": 0.3493753952880386
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 18,
+              "title": "Kernel Methods and the Kernel Trick in SVMs",
+              "score": 0.5194819856167476
+            },
+            {
+              "node_id": 13,
+              "title": "Hyperparameter Tuning with Grid Search",
+              "score": 0.447984259242166
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.42982372018390214
+            },
+            {
+              "node_id": 27,
+              "title": "Understanding the Linux Kernel and OS Internals",
+              "score": 0.38415858139673253
+            },
+            {
+              "node_id": 2,
+              "title": "Overfitting and Regularization Techniques",
+              "score": 0.3493755777911979
+            }
+          ]
+        }
+      ]
+    },
+    "C_vs_B_quantisation_alone": {
+      "vector_agreement": {
+        "min": 0.9858298052138856,
+        "mean": 0.9927635718556528,
+        "median": 0.9929616440410486,
+        "max": 0.995479615059521
+      },
+      "ranking_agreement": {
+        "spearman": {
+          "min": 0.9811850163794332,
+          "mean": 0.9928485970659452,
+          "median": 0.9933592080900158
+        },
+        "kendall": {
+          "min": 0.8994445235721409,
+          "mean": 0.937300004747662,
+          "median": 0.9379005839623987
+        },
+        "top5_overlap_distribution": {
+          "3": 2,
+          "4": 41,
+          "5": 77
+        },
+        "top10_overlap_distribution": {
+          "8": 5,
+          "9": 65,
+          "10": 50
+        },
+        "rank1_differs_count": 12,
+        "rank1_differs_fraction": 0.1,
+        "top5_identical_count": 77,
+        "top5_identical_fraction": 0.6416666666666667,
+        "mean_top5_overlap": 4.625,
+        "n_queries": 120
+      },
+      "worst_cases": [
+        {
+          "node_id": 102,
+          "title": "Notes on a Difficult Conversation",
+          "top5_overlap": 3,
+          "top10_overlap": 10,
+          "spearman": 0.9917746759720838,
+          "kendall": 0.9299245121777526,
+          "x_top5": [
+            {
+              "node_id": 113,
+              "title": "Processing a Disagreement with Family",
+              "score": 0.5281110410421799
+            },
+            {
+              "node_id": 107,
+              "title": "Rethinking a Friendship That Faded",
+              "score": 0.461132256308182
+            },
+            {
+              "node_id": 58,
+              "title": "Hermeneutics and the Art of Interpretation",
+              "score": 0.3753596621047368
+            },
+            {
+              "node_id": 60,
+              "title": "Close Reading as a Literary Method",
+              "score": 0.3718152682944639
+            },
+            {
+              "node_id": 115,
+              "title": "A Letter I Will Never Send",
+              "score": 0.36864681905810415
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 113,
+              "title": "Processing a Disagreement with Family",
+              "score": 0.5294143888814666
+            },
+            {
+              "node_id": 107,
+              "title": "Rethinking a Friendship That Faded",
+              "score": 0.47235568571257125
+            },
+            {
+              "node_id": 103,
+              "title": "Smoothing a Messy Period Into a Story",
+              "score": 0.3767932617701726
+            },
+            {
+              "node_id": 115,
+              "title": "A Letter I Will Never Send",
+              "score": 0.3709797482961036
+            },
+            {
+              "node_id": 57,
+              "title": "The Trolley Problem and Moral Intuition",
+              "score": 0.36034021414155387
+            }
+          ]
+        },
+        {
+          "node_id": 118,
+          "title": "Struggling to Hold My Attention Lately",
+          "top5_overlap": 3,
+          "top10_overlap": 10,
+          "spearman": 0.9947585813986614,
+          "kendall": 0.9413189004415328,
+          "x_top5": [
+            {
+              "node_id": 111,
+              "title": "Notes from a Long Train Ride",
+              "score": 0.5830256779305341
+            },
+            {
+              "node_id": 87,
+              "title": "When Climbing Movement Becomes Instinctive",
+              "score": 0.5753982442063119
+            },
+            {
+              "node_id": 116,
+              "title": "Reflections on Slowing Down This Year",
+              "score": 0.5105034406227364
+            },
+            {
+              "node_id": 100,
+              "title": "An Index of Personal Journal Themes",
+              "score": 0.507914374640358
+            },
+            {
+              "node_id": 41,
+              "title": "Living Deliberately Through Stoic Practice",
+              "score": 0.5059040904887386
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 87,
+              "title": "When Climbing Movement Becomes Instinctive",
+              "score": 0.5860939129156457
+            },
+            {
+              "node_id": 111,
+              "title": "Notes from a Long Train Ride",
+              "score": 0.5855713468742718
+            },
+            {
+              "node_id": 100,
+              "title": "An Index of Personal Journal Themes",
+              "score": 0.5234444223084431
+            },
+            {
+              "node_id": 101,
+              "title": "Morning Pages and Daily Reflection",
+              "score": 0.5077249319503033
+            },
+            {
+              "node_id": 103,
+              "title": "Smoothing a Messy Period Into a Story",
+              "score": 0.49650844609808736
+            }
+          ]
+        },
+        {
+          "node_id": 45,
+          "title": "Tacit Knowledge and Skills We Cannot Explain",
+          "top5_overlap": 4,
+          "top10_overlap": 8,
+          "spearman": 0.9929995727104403,
+          "kendall": 0.9350519868964536,
+          "x_top5": [
+            {
+              "node_id": 40,
+              "title": "Epistemology and the Limits of Knowledge",
+              "score": 0.4863230636798253
+            },
+            {
+              "node_id": 48,
+              "title": "Philosophy of Language and Meaning",
+              "score": 0.3980607793594738
+            },
+            {
+              "node_id": 43,
+              "title": "Phenomenology and the Structure of Experience",
+              "score": 0.3778809339782668
+            },
+            {
+              "node_id": 70,
+              "title": "Voice and Perspective in First Person Novels",
+              "score": 0.3379405970759468
+            },
+            {
+              "node_id": 117,
+              "title": "Trying to Sit with Boredom",
+              "score": 0.3293153878077138
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 40,
+              "title": "Epistemology and the Limits of Knowledge",
+              "score": 0.502638492080205
+            },
+            {
+              "node_id": 43,
+              "title": "Phenomenology and the Structure of Experience",
+              "score": 0.3851738732345353
+            },
+            {
+              "node_id": 48,
+              "title": "Philosophy of Language and Meaning",
+              "score": 0.38081188569815644
+            },
+            {
+              "node_id": 117,
+              "title": "Trying to Sit with Boredom",
+              "score": 0.3409455767004131
+            },
+            {
+              "node_id": 112,
+              "title": "Intentional Practices for Managing Daily Stress",
+              "score": 0.3349413883536201
+            }
+          ]
+        },
+        {
+          "node_id": 114,
+          "title": "Late Night Thoughts on Ambition",
+          "top5_overlap": 4,
+          "top10_overlap": 8,
+          "spearman": 0.9896168636946306,
+          "kendall": 0.9208090015667285,
+          "x_top5": [
+            {
+              "node_id": 101,
+              "title": "Morning Pages and Daily Reflection",
+              "score": 0.4033053325975119
+            },
+            {
+              "node_id": 105,
+              "title": "Reflections on a Milestone Birthday",
+              "score": 0.3685538746313315
+            },
+            {
+              "node_id": 49,
+              "title": "Existentialism and the Absurd Condition",
+              "score": 0.33423577383267167
+            },
+            {
+              "node_id": 109,
+              "title": "Sunday Evening Worries About Work",
+              "score": 0.33304759753905194
+            },
+            {
+              "node_id": 41,
+              "title": "Living Deliberately Through Stoic Practice",
+              "score": 0.3239854538976532
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 101,
+              "title": "Morning Pages and Daily Reflection",
+              "score": 0.3903856204174218
+            },
+            {
+              "node_id": 105,
+              "title": "Reflections on a Milestone Birthday",
+              "score": 0.37167465350479734
+            },
+            {
+              "node_id": 49,
+              "title": "Existentialism and the Absurd Condition",
+              "score": 0.3273850796916411
+            },
+            {
+              "node_id": 41,
+              "title": "Living Deliberately Through Stoic Practice",
+              "score": 0.3200225562367937
+            },
+            {
+              "node_id": 63,
+              "title": "The Hero's Journey in Epic Narrative",
+              "score": 0.3124532132873566
+            }
+          ]
+        },
+        {
+          "node_id": 18,
+          "title": "Kernel Methods and the Kernel Trick in SVMs",
+          "top5_overlap": 4,
+          "top10_overlap": 9,
+          "spearman": 0.993327161373024,
+          "kendall": 0.9347671271898591,
+          "x_top5": [
+            {
+              "node_id": 4,
+              "title": "Support Vector Machines in Practice",
+              "score": 0.5194819856167476
+            },
+            {
+              "node_id": 27,
+              "title": "Understanding the Linux Kernel and OS Internals",
+              "score": 0.4167566542269982
+            },
+            {
+              "node_id": 17,
+              "title": "Dimensionality Reduction with PCA Methods",
+              "score": 0.36831862056384423
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.3138153604232272
+            },
+            {
+              "node_id": 10,
+              "title": "Feature Engineering for Tabular Data",
+              "score": 0.3012589200555604
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 4,
+              "title": "Support Vector Machines in Practice",
+              "score": 0.5332029482166818
+            },
+            {
+              "node_id": 27,
+              "title": "Understanding the Linux Kernel and OS Internals",
+              "score": 0.41968068596825797
+            },
+            {
+              "node_id": 17,
+              "title": "Dimensionality Reduction with PCA Methods",
+              "score": 0.3751424011045214
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.32081227321220807
+            },
+            {
+              "node_id": 11,
+              "title": "Transfer Learning in Vision Models",
+              "score": 0.3041523149227685
+            }
+          ]
+        }
+      ]
+    },
+    "A_vs_B_combined": {
+      "vector_agreement": {
+        "min": 0.9858298235920085,
+        "mean": 0.992763564502059,
+        "median": 0.9929616320164085,
+        "max": 0.9954796077196245
+      },
+      "ranking_agreement": {
+        "spearman": {
+          "min": 0.9811850163794332,
+          "mean": 0.9928485970659452,
+          "median": 0.9933592080900158
+        },
+        "kendall": {
+          "min": 0.8994445235721409,
+          "mean": 0.937300004747662,
+          "median": 0.9379005839623987
+        },
+        "top5_overlap_distribution": {
+          "3": 2,
+          "4": 41,
+          "5": 77
+        },
+        "top10_overlap_distribution": {
+          "8": 5,
+          "9": 65,
+          "10": 50
+        },
+        "rank1_differs_count": 12,
+        "rank1_differs_fraction": 0.1,
+        "top5_identical_count": 77,
+        "top5_identical_fraction": 0.6416666666666667,
+        "mean_top5_overlap": 4.625,
+        "n_queries": 120
+      },
+      "worst_cases": [
+        {
+          "node_id": 102,
+          "title": "Notes on a Difficult Conversation",
+          "top5_overlap": 3,
+          "top10_overlap": 10,
+          "spearman": 0.9917746759720838,
+          "kendall": 0.9299245121777526,
+          "x_top5": [
+            {
+              "node_id": 113,
+              "title": "Processing a Disagreement with Family",
+              "score": 0.5281109426981865
+            },
+            {
+              "node_id": 107,
+              "title": "Rethinking a Friendship That Faded",
+              "score": 0.4611319224350107
+            },
+            {
+              "node_id": 58,
+              "title": "Hermeneutics and the Art of Interpretation",
+              "score": 0.37535951275686263
+            },
+            {
+              "node_id": 60,
+              "title": "Close Reading as a Literary Method",
+              "score": 0.3718153269795833
+            },
+            {
+              "node_id": 115,
+              "title": "A Letter I Will Never Send",
+              "score": 0.3686468877286013
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 113,
+              "title": "Processing a Disagreement with Family",
+              "score": 0.5294143888814666
+            },
+            {
+              "node_id": 107,
+              "title": "Rethinking a Friendship That Faded",
+              "score": 0.47235568571257125
+            },
+            {
+              "node_id": 103,
+              "title": "Smoothing a Messy Period Into a Story",
+              "score": 0.3767932617701726
+            },
+            {
+              "node_id": 115,
+              "title": "A Letter I Will Never Send",
+              "score": 0.3709797482961036
+            },
+            {
+              "node_id": 57,
+              "title": "The Trolley Problem and Moral Intuition",
+              "score": 0.36034021414155387
+            }
+          ]
+        },
+        {
+          "node_id": 118,
+          "title": "Struggling to Hold My Attention Lately",
+          "top5_overlap": 3,
+          "top10_overlap": 10,
+          "spearman": 0.9947585813986614,
+          "kendall": 0.9413189004415328,
+          "x_top5": [
+            {
+              "node_id": 111,
+              "title": "Notes from a Long Train Ride",
+              "score": 0.5830257494412481
+            },
+            {
+              "node_id": 87,
+              "title": "When Climbing Movement Becomes Instinctive",
+              "score": 0.5753980925584683
+            },
+            {
+              "node_id": 116,
+              "title": "Reflections on Slowing Down This Year",
+              "score": 0.5105036022673444
+            },
+            {
+              "node_id": 100,
+              "title": "An Index of Personal Journal Themes",
+              "score": 0.5079142315657289
+            },
+            {
+              "node_id": 41,
+              "title": "Living Deliberately Through Stoic Practice",
+              "score": 0.5059038027059388
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 87,
+              "title": "When Climbing Movement Becomes Instinctive",
+              "score": 0.5860939129156457
+            },
+            {
+              "node_id": 111,
+              "title": "Notes from a Long Train Ride",
+              "score": 0.5855713468742718
+            },
+            {
+              "node_id": 100,
+              "title": "An Index of Personal Journal Themes",
+              "score": 0.5234444223084431
+            },
+            {
+              "node_id": 101,
+              "title": "Morning Pages and Daily Reflection",
+              "score": 0.5077249319503033
+            },
+            {
+              "node_id": 103,
+              "title": "Smoothing a Messy Period Into a Story",
+              "score": 0.49650844609808736
+            }
+          ]
+        },
+        {
+          "node_id": 45,
+          "title": "Tacit Knowledge and Skills We Cannot Explain",
+          "top5_overlap": 4,
+          "top10_overlap": 8,
+          "spearman": 0.9929995727104403,
+          "kendall": 0.9350519868964536,
+          "x_top5": [
+            {
+              "node_id": 40,
+              "title": "Epistemology and the Limits of Knowledge",
+              "score": 0.4863232855425769
+            },
+            {
+              "node_id": 48,
+              "title": "Philosophy of Language and Meaning",
+              "score": 0.3980606865342994
+            },
+            {
+              "node_id": 43,
+              "title": "Phenomenology and the Structure of Experience",
+              "score": 0.3778808688849443
+            },
+            {
+              "node_id": 70,
+              "title": "Voice and Perspective in First Person Novels",
+              "score": 0.3379405050367321
+            },
+            {
+              "node_id": 117,
+              "title": "Trying to Sit with Boredom",
+              "score": 0.3293154462500383
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 40,
+              "title": "Epistemology and the Limits of Knowledge",
+              "score": 0.502638492080205
+            },
+            {
+              "node_id": 43,
+              "title": "Phenomenology and the Structure of Experience",
+              "score": 0.3851738732345353
+            },
+            {
+              "node_id": 48,
+              "title": "Philosophy of Language and Meaning",
+              "score": 0.38081188569815644
+            },
+            {
+              "node_id": 117,
+              "title": "Trying to Sit with Boredom",
+              "score": 0.3409455767004131
+            },
+            {
+              "node_id": 112,
+              "title": "Intentional Practices for Managing Daily Stress",
+              "score": 0.3349413883536201
+            }
+          ]
+        },
+        {
+          "node_id": 114,
+          "title": "Late Night Thoughts on Ambition",
+          "top5_overlap": 4,
+          "top10_overlap": 8,
+          "spearman": 0.9896168636946306,
+          "kendall": 0.9208090015667285,
+          "x_top5": [
+            {
+              "node_id": 101,
+              "title": "Morning Pages and Daily Reflection",
+              "score": 0.4033054075614849
+            },
+            {
+              "node_id": 105,
+              "title": "Reflections on a Milestone Birthday",
+              "score": 0.368553887801059
+            },
+            {
+              "node_id": 49,
+              "title": "Existentialism and the Absurd Condition",
+              "score": 0.3342357715187776
+            },
+            {
+              "node_id": 109,
+              "title": "Sunday Evening Worries About Work",
+              "score": 0.3330474585510082
+            },
+            {
+              "node_id": 41,
+              "title": "Living Deliberately Through Stoic Practice",
+              "score": 0.323985493838393
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 101,
+              "title": "Morning Pages and Daily Reflection",
+              "score": 0.3903856204174218
+            },
+            {
+              "node_id": 105,
+              "title": "Reflections on a Milestone Birthday",
+              "score": 0.37167465350479734
+            },
+            {
+              "node_id": 49,
+              "title": "Existentialism and the Absurd Condition",
+              "score": 0.3273850796916411
+            },
+            {
+              "node_id": 41,
+              "title": "Living Deliberately Through Stoic Practice",
+              "score": 0.3200225562367937
+            },
+            {
+              "node_id": 63,
+              "title": "The Hero's Journey in Epic Narrative",
+              "score": 0.3124532132873566
+            }
+          ]
+        },
+        {
+          "node_id": 18,
+          "title": "Kernel Methods and the Kernel Trick in SVMs",
+          "top5_overlap": 4,
+          "top10_overlap": 9,
+          "spearman": 0.993327161373024,
+          "kendall": 0.9347671271898591,
+          "x_top5": [
+            {
+              "node_id": 4,
+              "title": "Support Vector Machines in Practice",
+              "score": 0.5194818194557327
+            },
+            {
+              "node_id": 27,
+              "title": "Understanding the Linux Kernel and OS Internals",
+              "score": 0.4167568658260514
+            },
+            {
+              "node_id": 17,
+              "title": "Dimensionality Reduction with PCA Methods",
+              "score": 0.36831847761926323
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.313815408440416
+            },
+            {
+              "node_id": 10,
+              "title": "Feature Engineering for Tabular Data",
+              "score": 0.30125867683984964
+            }
+          ],
+          "y_top5": [
+            {
+              "node_id": 4,
+              "title": "Support Vector Machines in Practice",
+              "score": 0.5332029482166818
+            },
+            {
+              "node_id": 27,
+              "title": "Understanding the Linux Kernel and OS Internals",
+              "score": 0.41968068596825797
+            },
+            {
+              "node_id": 17,
+              "title": "Dimensionality Reduction with PCA Methods",
+              "score": 0.3751424011045214
+            },
+            {
+              "node_id": 5,
+              "title": "The Bias Variance Tradeoff in Learning",
+              "score": 0.32081227321220807
+            },
+            {
+              "node_id": 11,
+              "title": "Transfer Learning in Vision Models",
+              "score": 0.3041523149227685
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "model_file_sizes": {
+    "model_quantized_onnx_bytes": 22972370,
+    "model_fp32_onnx_bytes": 90387606,
+    "cache_dir": "C:\\Users\\kroderik\\Projects\\obsidian-generator\\node_modules\\@xenova\\transformers\\.cache\\Xenova\\all-MiniLM-L6-v2\\onnx",
+    "fp32_to_quantized_ratio": 3.9346225922706277
+  },
+  "timing": {
+    "path_b_quantized": {
+      "model_load_ms": 163.48489999999998,
+      "embed_loop_ms": 6430.8349,
+      "embed_loop_ms_per_note": 53.590290833333334,
+      "total_ms": 6924.3493,
+      "n_notes": 120
+    },
+    "path_c_fp32": {
+      "model_load_ms": 3968.9339,
+      "embed_loop_ms": 9657.243999999999,
+      "embed_loop_ms_per_note": 80.47703333333332,
+      "total_ms": 13964.1847,
+      "n_notes": 120
+    },
+    "fp32_to_quantized_embed_time_ratio": 1.5017092104168308
+  },
+  "worst_case_tracking": {
+    "102": {
+      "title": "Notes on a Difficult Conversation",
+      "top5_overlap_A_vs_B_baseline": 3,
+      "top5_overlap_A_vs_C": 5,
+      "spearman_A_vs_B_baseline": 0.9917746759720838,
+      "spearman_A_vs_C": 1.0,
+      "verdict": "improves under A-vs-C (runtime alone)"
+    },
+    "118": {
+      "title": "Struggling to Hold My Attention Lately",
+      "top5_overlap_A_vs_B_baseline": 3,
+      "top5_overlap_A_vs_C": 5,
+      "spearman_A_vs_B_baseline": 0.9947585813986614,
+      "spearman_A_vs_C": 1.0,
+      "verdict": "improves under A-vs-C (runtime alone)"
+    }
+  },
+  "verdict": {
+    "runtime_divergence_from_perfect_top5": 0.0,
+    "quantisation_divergence_from_perfect_top5": 0.375,
+    "combined_divergence_from_perfect_top5": 0.375,
+    "dominant_variable": "quantisation entirely"
+  }
+}

@@ -1,0 +1,1253 @@
+{
+  "demand": {
+    "0": 23,
+    "1": 19,
+    "2": 23,
+    "3": 20,
+    "4": 15,
+    "5": 31
+  },
+  "readmission": {
+    "per_community": {
+      "0": {
+        "admitted": [
+          "0-04",
+          "0-10",
+          "0-t1-06",
+          "0-t1-07",
+          "0-t1-08",
+          "0-t1-09",
+          "0-t1-10",
+          "0-t2-01",
+          "0-t2-03",
+          "0-t2-04",
+          "0-t3-02",
+          "0-t3-05"
+        ],
+        "offered": 14,
+        "rejected": [
+          {
+            "concept_id": "0-t2-02",
+            "name": "Test-Train Discrepancy Analysis",
+            "reason": "no_unique_anchor"
+          },
+          {
+            "concept_id": "0-t2-05",
+            "name": "Performance Under Distribution Shift",
+            "reason": "no_unique_anchor"
+          }
+        ]
+      },
+      "2": {
+        "admitted": [
+          "2-04"
+        ],
+        "offered": 1,
+        "rejected": []
+      },
+      "3": {
+        "admitted": [
+          "3-10",
+          "3-t1-04"
+        ],
+        "offered": 2,
+        "rejected": []
+      }
+    },
+    "readmitted_round": [
+      6
+    ],
+    "rule": "concepts excluded as 'trap_stem' by the removed reserved-word rule, offered to concept_pool.AdmissionState.try_admit in (round, concept_id) order"
+  },
+  "source_graph": "evaluation/output/graph.json",
+  "still_below_demand": [],
+  "supply": {
+    "0": {
+      "demand": 23,
+      "excluded_by_reason": {
+        "no_unique_anchor": 2
+      },
+      "slack_vs_demand": 25,
+      "slack_vs_target": 22,
+      "total": 50,
+      "usable": 48,
+      "usable_per_sub_area": {
+        "feature representation": 5,
+        "model evaluation": 18,
+        "neural network architectures": 10,
+        "optimisation techniques": 10,
+        "regularisation methods": 5
+      }
+    },
+    "1": {
+      "demand": 19,
+      "excluded_by_reason": {},
+      "slack_vs_demand": 16,
+      "slack_vs_target": 13,
+      "total": 35,
+      "usable": 35,
+      "usable_per_sub_area": {
+        "Compiler construction": 5,
+        "Concurrency models": 5,
+        "Distributed systems": 5,
+        "Memory management": 5,
+        "Operating system internals": 5,
+        "Software design patterns": 10
+      }
+    },
+    "2": {
+      "demand": 23,
+      "excluded_by_reason": {},
+      "slack_vs_demand": 12,
+      "slack_vs_target": 9,
+      "total": 35,
+      "usable": 35,
+      "usable_per_sub_area": {
+        "Aesthetics": 5,
+        "Epistemology": 5,
+        "Ethical Theory": 10,
+        "Logic and Reasoning": 5,
+        "Metaphysics": 5,
+        "Political Philosophy": 5
+      }
+    },
+    "3": {
+      "demand": 20,
+      "excluded_by_reason": {
+        "no_unique_anchor": 1
+      },
+      "slack_vs_demand": 14,
+      "slack_vs_target": 11,
+      "total": 35,
+      "usable": 34,
+      "usable_per_sub_area": {
+        "Adaptation Studies": 5,
+        "Character Development": 10,
+        "Cultural Influence": 5,
+        "Genre Classification": 9,
+        "Narrative Structure": 5
+      }
+    },
+    "4": {
+      "demand": 15,
+      "excluded_by_reason": {},
+      "slack_vs_demand": 20,
+      "slack_vs_target": 17,
+      "total": 35,
+      "usable": 35,
+      "usable_per_sub_area": {
+        "Climbing Equipment": 5,
+        "Climbing Safety": 5,
+        "Climbing Techniques": 5,
+        "Indoor Climbing": 5,
+        "Mountain Climbing": 5,
+        "Rock Climbing": 10
+      }
+    },
+    "5": {
+      "demand": 31,
+      "excluded_by_reason": {
+        "duplicate_name": 15,
+        "no_unique_anchor": 3,
+        "would_break_uniqueness": 1
+      },
+      "slack_vs_demand": 10,
+      "slack_vs_target": 7,
+      "total": 60,
+      "usable": 41,
+      "usable_per_sub_area": {
+        "Creative Expression": 8,
+        "Emotional Reflection": 10,
+        "Goal Setting": 10,
+        "Memory Documentation": 5,
+        "Self-Assessment": 8
+      }
+    }
+  },
+  "target_slack": 3,
+  "topup_history": {
+    "calls": [
+      {
+        "admitted_ids": [
+          "0-t1-01",
+          "0-t1-02",
+          "0-t1-03",
+          "0-t1-04",
+          "0-t1-05"
+        ],
+        "call_index_within_round": 0,
+        "community_id": 0,
+        "n_admitted": 5,
+        "n_returned": 5,
+        "rejected": [],
+        "round": 1,
+        "seed": 1042,
+        "sub_area": "optimisation techniques",
+        "usable_after": 28
+      },
+      {
+        "admitted_ids": [],
+        "call_index_within_round": 1,
+        "community_id": 0,
+        "n_admitted": 0,
+        "n_returned": 5,
+        "rejected": [
+          {
+            "concept_id": "0-t1-06",
+            "name": "Generalization Gap Analysis",
+            "reason": "trap_stem"
+          },
+          {
+            "concept_id": "0-t1-07",
+            "name": "Uncertainty Quantification in Predictions",
+            "reason": "trap_stem"
+          },
+          {
+            "concept_id": "0-t1-08",
+            "name": "Robustness to Input Perturbations",
+            "reason": "trap_stem"
+          },
+          {
+            "concept_id": "0-t1-09",
+            "name": "Interpretability of Model Decisions",
+            "reason": "trap_stem"
+          },
+          {
+            "concept_id": "0-t1-10",
+            "name": "Evaluation Under Distribution Shift",
+            "reason": "trap_stem"
+          }
+        ],
+        "round": 1,
+        "seed": 1043,
+        "sub_area": "model evaluation",
+        "usable_after": 28
+      },
+      {
+        "admitted_ids": [
+          "0-t1-11",
+          "0-t1-12",
+          "0-t1-13",
+          "0-t1-14",
+          "0-t1-15"
+        ],
+        "call_index_within_round": 2,
+        "community_id": 0,
+        "n_admitted": 5,
+        "n_returned": 5,
+        "rejected": [],
+        "round": 1,
+        "seed": 1044,
+        "sub_area": "neural network architectures",
+        "usable_after": 33
+      },
+      {
+        "admitted_ids": [
+          "1-t1-01",
+          "1-t1-02",
+          "1-t1-03",
+          "1-t1-04",
+          "1-t1-05"
+        ],
+        "call_index_within_round": 3,
+        "community_id": 1,
+        "n_admitted": 5,
+        "n_returned": 5,
+        "rejected": [],
+        "round": 1,
+        "seed": 1045,
+        "sub_area": "Software design patterns",
+        "usable_after": 35
+      },
+      {
+        "admitted_ids": [
+          "2-t1-01",
+          "2-t1-02",
+          "2-t1-03",
+          "2-t1-04",
+          "2-t1-05"
+        ],
+        "call_index_within_round": 4,
+        "community_id": 2,
+        "n_admitted": 5,
+        "n_returned": 5,
+        "rejected": [],
+        "round": 1,
+        "seed": 1046,
+        "sub_area": "Ethical Theory",
+        "usable_after": 34
+      },
+      {
+        "admitted_ids": [
+          "3-t1-01",
+          "3-t1-02",
+          "3-t1-03",
+          "3-t1-05"
+        ],
+        "call_index_within_round": 5,
+        "community_id": 3,
+        "n_admitted": 4,
+        "n_returned": 5,
+        "rejected": [
+          {
+            "concept_id": "3-t1-04",
+            "name": "Dialogue as Identity Marker",
+            "reason": "trap_stem"
+          }
+        ],
+        "round": 1,
+        "seed": 1047,
+        "sub_area": "Character Development",
+        "usable_after": 27
+      },
+      {
+        "admitted_ids": [
+          "3-t1-06",
+          "3-t1-07",
+          "3-t1-08",
+          "3-t1-09",
+          "3-t1-10"
+        ],
+        "call_index_within_round": 6,
+        "community_id": 3,
+        "n_admitted": 5,
+        "n_returned": 5,
+        "rejected": [],
+        "round": 1,
+        "seed": 1048,
+        "sub_area": "Genre Classification",
+        "usable_after": 32
+      },
+      {
+        "admitted_ids": [
+          "4-t1-01",
+          "4-t1-02",
+          "4-t1-03",
+          "4-t1-04",
+          "4-t1-05"
+        ],
+        "call_index_within_round": 7,
+        "community_id": 4,
+        "n_admitted": 5,
+        "n_returned": 5,
+        "rejected": [],
+        "round": 1,
+        "seed": 1049,
+        "sub_area": "Rock Climbing",
+        "usable_after": 35
+      },
+      {
+        "admitted_ids": [
+          "5-t1-01",
+          "5-t1-02",
+          "5-t1-03",
+          "5-t1-04",
+          "5-t1-05"
+        ],
+        "call_index_within_round": 8,
+        "community_id": 5,
+        "n_admitted": 5,
+        "n_returned": 5,
+        "rejected": [],
+        "round": 1,
+        "seed": 1050,
+        "sub_area": "Emotional Reflection",
+        "usable_after": 30
+      },
+      {
+        "admitted_ids": [
+          "5-t1-06",
+          "5-t1-07",
+          "5-t1-08",
+          "5-t1-09",
+          "5-t1-10"
+        ],
+        "call_index_within_round": 9,
+        "community_id": 5,
+        "n_admitted": 5,
+        "n_returned": 5,
+        "rejected": [],
+        "round": 1,
+        "seed": 1051,
+        "sub_area": "Goal Setting",
+        "usable_after": 35
+      },
+      {
+        "admitted_ids": [],
+        "call_index_within_round": 10,
+        "community_id": 5,
+        "n_admitted": 0,
+        "n_returned": 5,
+        "rejected": [
+          {
+            "concept_id": "5-t1-11",
+            "name": "Temporal Memory Encoding",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t1-12",
+            "name": "Sensory Detail Archiving",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t1-13",
+            "name": "Event Contextualization",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t1-14",
+            "name": "Memory Retrieval Triggers",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t1-15",
+            "name": "Memory Fragmentation Tracking",
+            "reason": "duplicate_name"
+          }
+        ],
+        "round": 1,
+        "seed": 1052,
+        "sub_area": "Memory Documentation",
+        "usable_after": 35
+      },
+      {
+        "admitted_ids": [],
+        "call_index_within_round": 0,
+        "community_id": 0,
+        "n_admitted": 0,
+        "n_returned": 5,
+        "rejected": [
+          {
+            "concept_id": "0-t2-01",
+            "name": "Validation Loss Monitoring",
+            "reason": "trap_stem"
+          },
+          {
+            "concept_id": "0-t2-02",
+            "name": "Test-Train Discrepancy Analysis",
+            "reason": "trap_stem"
+          },
+          {
+            "concept_id": "0-t2-03",
+            "name": "Robustness to Input Perturbation",
+            "reason": "trap_stem"
+          },
+          {
+            "concept_id": "0-t2-04",
+            "name": "Uncertainty Estimation in Predictions",
+            "reason": "trap_stem"
+          },
+          {
+            "concept_id": "0-t2-05",
+            "name": "Performance Under Distribution Shift",
+            "reason": "trap_stem"
+          }
+        ],
+        "round": 2,
+        "seed": 2042,
+        "sub_area": "model evaluation",
+        "usable_after": 33
+      },
+      {
+        "admitted_ids": [],
+        "call_index_within_round": 1,
+        "community_id": 5,
+        "n_admitted": 0,
+        "n_returned": 5,
+        "rejected": [
+          {
+            "concept_id": "5-t2-01",
+            "name": "Temporal Memory Encoding",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t2-02",
+            "name": "Sensory Detail Archiving",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t2-03",
+            "name": "Event Contextualization",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t2-04",
+            "name": "Memory Retrieval Triggers",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t2-05",
+            "name": "Memory Fragmentation Tracking",
+            "reason": "duplicate_name"
+          }
+        ],
+        "round": 2,
+        "seed": 2043,
+        "sub_area": "Memory Documentation",
+        "usable_after": 35
+      },
+      {
+        "admitted_ids": [
+          "0-t3-01",
+          "0-t3-03",
+          "0-t3-04"
+        ],
+        "call_index_within_round": 0,
+        "community_id": 0,
+        "n_admitted": 3,
+        "n_returned": 5,
+        "rejected": [
+          {
+            "concept_id": "0-t3-02",
+            "name": "Learning Curve Analysis",
+            "reason": "trap_stem"
+          },
+          {
+            "concept_id": "0-t3-05",
+            "name": "Model Stability Assessment",
+            "reason": "trap_stem"
+          }
+        ],
+        "round": 3,
+        "seed": 3042,
+        "sub_area": "model evaluation",
+        "usable_after": 36
+      },
+      {
+        "admitted_ids": [],
+        "call_index_within_round": 1,
+        "community_id": 5,
+        "n_admitted": 0,
+        "n_returned": 5,
+        "rejected": [
+          {
+            "concept_id": "5-t3-01",
+            "name": "Temporal Memory Encoding",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t3-02",
+            "name": "Sensory Detail Archiving",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t3-03",
+            "name": "Event Contextualization",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t3-04",
+            "name": "Memory Retrieval Triggers",
+            "reason": "duplicate_name"
+          },
+          {
+            "concept_id": "5-t3-05",
+            "name": "Memory Fragmentation Tracking",
+            "reason": "duplicate_name"
+          }
+        ],
+        "round": 3,
+        "seed": 3043,
+        "sub_area": "Memory Documentation",
+        "usable_after": 35
+      },
+      {
+        "admitted_ids": [
+          "5-t4-02",
+          "5-t4-03",
+          "5-t4-04"
+        ],
+        "call_index_within_round": 0,
+        "community_id": 5,
+        "n_admitted": 3,
+        "n_returned": 5,
+        "rejected": [
+          {
+            "concept_id": "5-t4-01",
+            "name": "Self-Consistency Across Time",
+            "reason": "no_unique_anchor"
+          },
+          {
+            "concept_id": "5-t4-05",
+            "name": "Temporal Self-Comparison",
+            "reason": "no_unique_anchor"
+          }
+        ],
+        "round": 4,
+        "seed": 4042,
+        "sub_area": "Self-Assessment",
+        "usable_after": 38
+      },
+      {
+        "admitted_ids": [
+          "5-t5-02",
+          "5-t5-03",
+          "5-t5-05"
+        ],
+        "call_index_within_round": 0,
+        "community_id": 5,
+        "n_admitted": 3,
+        "n_returned": 5,
+        "rejected": [
+          {
+            "concept_id": "5-t5-01",
+            "name": "Metaphorical Thought Mapping",
+            "reason": "would_break_uniqueness"
+          },
+          {
+            "concept_id": "5-t5-04",
+            "name": "Emotional Symbol Encoding",
+            "reason": "no_unique_anchor"
+          }
+        ],
+        "round": 5,
+        "seed": 5042,
+        "sub_area": "Creative Expression",
+        "usable_after": 41
+      }
+    ],
+    "note": "LLM top-up calls as they were run, with the seed of every call. Each supply snapshot carries the demand it was computed against.",
+    "rounds": [
+      {
+        "round": 1,
+        "supply_after": {
+          "0": {
+            "demand": 31,
+            "excluded_by_reason": {
+              "trap_stem": 7
+            },
+            "slack_vs_demand": 2,
+            "slack_vs_target": -1,
+            "total": 40,
+            "usable": 33,
+            "usable_per_sub_area": {
+              "feature representation": 5,
+              "model evaluation": 4,
+              "neural network architectures": 10,
+              "optimisation techniques": 9,
+              "regularisation methods": 5
+            }
+          },
+          "1": {
+            "demand": 28,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Compiler construction": 5,
+              "Concurrency models": 5,
+              "Distributed systems": 5,
+              "Memory management": 5,
+              "Operating system internals": 5,
+              "Software design patterns": 10
+            }
+          },
+          "2": {
+            "demand": 27,
+            "excluded_by_reason": {
+              "trap_stem": 1
+            },
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 34,
+            "usable_per_sub_area": {
+              "Aesthetics": 5,
+              "Epistemology": 5,
+              "Ethical Theory": 9,
+              "Logic and Reasoning": 5,
+              "Metaphysics": 5,
+              "Political Philosophy": 5
+            }
+          },
+          "3": {
+            "demand": 26,
+            "excluded_by_reason": {
+              "no_unique_anchor": 1,
+              "trap_stem": 2
+            },
+            "slack_vs_demand": 6,
+            "slack_vs_target": 3,
+            "total": 35,
+            "usable": 32,
+            "usable_per_sub_area": {
+              "Adaptation Studies": 5,
+              "Character Development": 8,
+              "Cultural Influence": 5,
+              "Genre Classification": 9,
+              "Narrative Structure": 5
+            }
+          },
+          "4": {
+            "demand": 30,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 5,
+            "slack_vs_target": 2,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Climbing Equipment": 5,
+              "Climbing Safety": 5,
+              "Climbing Techniques": 5,
+              "Indoor Climbing": 5,
+              "Mountain Climbing": 5,
+              "Rock Climbing": 10
+            }
+          },
+          "5": {
+            "demand": 36,
+            "excluded_by_reason": {
+              "duplicate_name": 5
+            },
+            "slack_vs_demand": -1,
+            "slack_vs_target": -4,
+            "total": 40,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Creative Expression": 5,
+              "Emotional Reflection": 10,
+              "Goal Setting": 10,
+              "Memory Documentation": 5,
+              "Self-Assessment": 5
+            }
+          }
+        }
+      },
+      {
+        "round": 2,
+        "supply_after": {
+          "0": {
+            "demand": 31,
+            "excluded_by_reason": {
+              "trap_stem": 12
+            },
+            "slack_vs_demand": 2,
+            "slack_vs_target": -1,
+            "total": 45,
+            "usable": 33,
+            "usable_per_sub_area": {
+              "feature representation": 5,
+              "model evaluation": 4,
+              "neural network architectures": 10,
+              "optimisation techniques": 9,
+              "regularisation methods": 5
+            }
+          },
+          "1": {
+            "demand": 28,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Compiler construction": 5,
+              "Concurrency models": 5,
+              "Distributed systems": 5,
+              "Memory management": 5,
+              "Operating system internals": 5,
+              "Software design patterns": 10
+            }
+          },
+          "2": {
+            "demand": 27,
+            "excluded_by_reason": {
+              "trap_stem": 1
+            },
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 34,
+            "usable_per_sub_area": {
+              "Aesthetics": 5,
+              "Epistemology": 5,
+              "Ethical Theory": 9,
+              "Logic and Reasoning": 5,
+              "Metaphysics": 5,
+              "Political Philosophy": 5
+            }
+          },
+          "3": {
+            "demand": 26,
+            "excluded_by_reason": {
+              "no_unique_anchor": 1,
+              "trap_stem": 2
+            },
+            "slack_vs_demand": 6,
+            "slack_vs_target": 3,
+            "total": 35,
+            "usable": 32,
+            "usable_per_sub_area": {
+              "Adaptation Studies": 5,
+              "Character Development": 8,
+              "Cultural Influence": 5,
+              "Genre Classification": 9,
+              "Narrative Structure": 5
+            }
+          },
+          "4": {
+            "demand": 30,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 5,
+            "slack_vs_target": 2,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Climbing Equipment": 5,
+              "Climbing Safety": 5,
+              "Climbing Techniques": 5,
+              "Indoor Climbing": 5,
+              "Mountain Climbing": 5,
+              "Rock Climbing": 10
+            }
+          },
+          "5": {
+            "demand": 36,
+            "excluded_by_reason": {
+              "duplicate_name": 10
+            },
+            "slack_vs_demand": -1,
+            "slack_vs_target": -4,
+            "total": 45,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Creative Expression": 5,
+              "Emotional Reflection": 10,
+              "Goal Setting": 10,
+              "Memory Documentation": 5,
+              "Self-Assessment": 5
+            }
+          }
+        }
+      },
+      {
+        "round": 3,
+        "supply_after": {
+          "0": {
+            "demand": 31,
+            "excluded_by_reason": {
+              "trap_stem": 14
+            },
+            "slack_vs_demand": 5,
+            "slack_vs_target": 2,
+            "total": 50,
+            "usable": 36,
+            "usable_per_sub_area": {
+              "feature representation": 5,
+              "model evaluation": 7,
+              "neural network architectures": 10,
+              "optimisation techniques": 9,
+              "regularisation methods": 5
+            }
+          },
+          "1": {
+            "demand": 28,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Compiler construction": 5,
+              "Concurrency models": 5,
+              "Distributed systems": 5,
+              "Memory management": 5,
+              "Operating system internals": 5,
+              "Software design patterns": 10
+            }
+          },
+          "2": {
+            "demand": 27,
+            "excluded_by_reason": {
+              "trap_stem": 1
+            },
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 34,
+            "usable_per_sub_area": {
+              "Aesthetics": 5,
+              "Epistemology": 5,
+              "Ethical Theory": 9,
+              "Logic and Reasoning": 5,
+              "Metaphysics": 5,
+              "Political Philosophy": 5
+            }
+          },
+          "3": {
+            "demand": 26,
+            "excluded_by_reason": {
+              "no_unique_anchor": 1,
+              "trap_stem": 2
+            },
+            "slack_vs_demand": 6,
+            "slack_vs_target": 3,
+            "total": 35,
+            "usable": 32,
+            "usable_per_sub_area": {
+              "Adaptation Studies": 5,
+              "Character Development": 8,
+              "Cultural Influence": 5,
+              "Genre Classification": 9,
+              "Narrative Structure": 5
+            }
+          },
+          "4": {
+            "demand": 30,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 5,
+            "slack_vs_target": 2,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Climbing Equipment": 5,
+              "Climbing Safety": 5,
+              "Climbing Techniques": 5,
+              "Indoor Climbing": 5,
+              "Mountain Climbing": 5,
+              "Rock Climbing": 10
+            }
+          },
+          "5": {
+            "demand": 36,
+            "excluded_by_reason": {
+              "duplicate_name": 15
+            },
+            "slack_vs_demand": -1,
+            "slack_vs_target": -4,
+            "total": 50,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Creative Expression": 5,
+              "Emotional Reflection": 10,
+              "Goal Setting": 10,
+              "Memory Documentation": 5,
+              "Self-Assessment": 5
+            }
+          }
+        }
+      },
+      {
+        "round": 4,
+        "supply_after": {
+          "0": {
+            "demand": 31,
+            "excluded_by_reason": {
+              "trap_stem": 14
+            },
+            "slack_vs_demand": 5,
+            "slack_vs_target": 2,
+            "total": 50,
+            "usable": 36,
+            "usable_per_sub_area": {
+              "feature representation": 5,
+              "model evaluation": 7,
+              "neural network architectures": 10,
+              "optimisation techniques": 9,
+              "regularisation methods": 5
+            }
+          },
+          "1": {
+            "demand": 28,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Compiler construction": 5,
+              "Concurrency models": 5,
+              "Distributed systems": 5,
+              "Memory management": 5,
+              "Operating system internals": 5,
+              "Software design patterns": 10
+            }
+          },
+          "2": {
+            "demand": 27,
+            "excluded_by_reason": {
+              "trap_stem": 1
+            },
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 34,
+            "usable_per_sub_area": {
+              "Aesthetics": 5,
+              "Epistemology": 5,
+              "Ethical Theory": 9,
+              "Logic and Reasoning": 5,
+              "Metaphysics": 5,
+              "Political Philosophy": 5
+            }
+          },
+          "3": {
+            "demand": 26,
+            "excluded_by_reason": {
+              "no_unique_anchor": 1,
+              "trap_stem": 2
+            },
+            "slack_vs_demand": 6,
+            "slack_vs_target": 3,
+            "total": 35,
+            "usable": 32,
+            "usable_per_sub_area": {
+              "Adaptation Studies": 5,
+              "Character Development": 8,
+              "Cultural Influence": 5,
+              "Genre Classification": 9,
+              "Narrative Structure": 5
+            }
+          },
+          "4": {
+            "demand": 30,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 5,
+            "slack_vs_target": 2,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Climbing Equipment": 5,
+              "Climbing Safety": 5,
+              "Climbing Techniques": 5,
+              "Indoor Climbing": 5,
+              "Mountain Climbing": 5,
+              "Rock Climbing": 10
+            }
+          },
+          "5": {
+            "demand": 36,
+            "excluded_by_reason": {
+              "duplicate_name": 15,
+              "no_unique_anchor": 2
+            },
+            "slack_vs_demand": 2,
+            "slack_vs_target": -1,
+            "total": 55,
+            "usable": 38,
+            "usable_per_sub_area": {
+              "Creative Expression": 5,
+              "Emotional Reflection": 10,
+              "Goal Setting": 10,
+              "Memory Documentation": 5,
+              "Self-Assessment": 8
+            }
+          }
+        }
+      },
+      {
+        "round": 5,
+        "supply_after": {
+          "0": {
+            "demand": 31,
+            "excluded_by_reason": {
+              "trap_stem": 14
+            },
+            "slack_vs_demand": 5,
+            "slack_vs_target": 2,
+            "total": 50,
+            "usable": 36,
+            "usable_per_sub_area": {
+              "feature representation": 5,
+              "model evaluation": 7,
+              "neural network architectures": 10,
+              "optimisation techniques": 9,
+              "regularisation methods": 5
+            }
+          },
+          "1": {
+            "demand": 28,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Compiler construction": 5,
+              "Concurrency models": 5,
+              "Distributed systems": 5,
+              "Memory management": 5,
+              "Operating system internals": 5,
+              "Software design patterns": 10
+            }
+          },
+          "2": {
+            "demand": 27,
+            "excluded_by_reason": {
+              "trap_stem": 1
+            },
+            "slack_vs_demand": 7,
+            "slack_vs_target": 4,
+            "total": 35,
+            "usable": 34,
+            "usable_per_sub_area": {
+              "Aesthetics": 5,
+              "Epistemology": 5,
+              "Ethical Theory": 9,
+              "Logic and Reasoning": 5,
+              "Metaphysics": 5,
+              "Political Philosophy": 5
+            }
+          },
+          "3": {
+            "demand": 26,
+            "excluded_by_reason": {
+              "no_unique_anchor": 1,
+              "trap_stem": 2
+            },
+            "slack_vs_demand": 6,
+            "slack_vs_target": 3,
+            "total": 35,
+            "usable": 32,
+            "usable_per_sub_area": {
+              "Adaptation Studies": 5,
+              "Character Development": 8,
+              "Cultural Influence": 5,
+              "Genre Classification": 9,
+              "Narrative Structure": 5
+            }
+          },
+          "4": {
+            "demand": 30,
+            "excluded_by_reason": {},
+            "slack_vs_demand": 5,
+            "slack_vs_target": 2,
+            "total": 35,
+            "usable": 35,
+            "usable_per_sub_area": {
+              "Climbing Equipment": 5,
+              "Climbing Safety": 5,
+              "Climbing Techniques": 5,
+              "Indoor Climbing": 5,
+              "Mountain Climbing": 5,
+              "Rock Climbing": 10
+            }
+          },
+          "5": {
+            "demand": 36,
+            "excluded_by_reason": {
+              "duplicate_name": 15,
+              "no_unique_anchor": 3,
+              "would_break_uniqueness": 1
+            },
+            "slack_vs_demand": 5,
+            "slack_vs_target": 2,
+            "total": 60,
+            "usable": 41,
+            "usable_per_sub_area": {
+              "Creative Expression": 8,
+              "Emotional Reflection": 10,
+              "Goal Setting": 10,
+              "Memory Documentation": 5,
+              "Self-Assessment": 8
+            }
+          }
+        }
+      }
+    ],
+    "supply_before_first_round": {
+      "0": {
+        "demand": 31,
+        "excluded_by_reason": {
+          "trap_stem": 2
+        },
+        "slack_vs_demand": -8,
+        "slack_vs_target": -11,
+        "total": 25,
+        "usable": 23,
+        "usable_per_sub_area": {
+          "feature representation": 5,
+          "model evaluation": 4,
+          "neural network architectures": 5,
+          "optimisation techniques": 4,
+          "regularisation methods": 5
+        }
+      },
+      "1": {
+        "demand": 28,
+        "excluded_by_reason": {},
+        "slack_vs_demand": 2,
+        "slack_vs_target": -1,
+        "total": 30,
+        "usable": 30,
+        "usable_per_sub_area": {
+          "Compiler construction": 5,
+          "Concurrency models": 5,
+          "Distributed systems": 5,
+          "Memory management": 5,
+          "Operating system internals": 5,
+          "Software design patterns": 5
+        }
+      },
+      "2": {
+        "demand": 27,
+        "excluded_by_reason": {
+          "trap_stem": 1
+        },
+        "slack_vs_demand": 2,
+        "slack_vs_target": -1,
+        "total": 30,
+        "usable": 29,
+        "usable_per_sub_area": {
+          "Aesthetics": 5,
+          "Epistemology": 5,
+          "Ethical Theory": 4,
+          "Logic and Reasoning": 5,
+          "Metaphysics": 5,
+          "Political Philosophy": 5
+        }
+      },
+      "3": {
+        "demand": 26,
+        "excluded_by_reason": {
+          "no_unique_anchor": 1,
+          "trap_stem": 1
+        },
+        "slack_vs_demand": -3,
+        "slack_vs_target": -6,
+        "total": 25,
+        "usable": 23,
+        "usable_per_sub_area": {
+          "Adaptation Studies": 5,
+          "Character Development": 4,
+          "Cultural Influence": 5,
+          "Genre Classification": 4,
+          "Narrative Structure": 5
+        }
+      },
+      "4": {
+        "demand": 30,
+        "excluded_by_reason": {},
+        "slack_vs_demand": 0,
+        "slack_vs_target": -3,
+        "total": 30,
+        "usable": 30,
+        "usable_per_sub_area": {
+          "Climbing Equipment": 5,
+          "Climbing Safety": 5,
+          "Climbing Techniques": 5,
+          "Indoor Climbing": 5,
+          "Mountain Climbing": 5,
+          "Rock Climbing": 5
+        }
+      },
+      "5": {
+        "demand": 36,
+        "excluded_by_reason": {},
+        "slack_vs_demand": -11,
+        "slack_vs_target": -14,
+        "total": 25,
+        "usable": 25,
+        "usable_per_sub_area": {
+          "Creative Expression": 5,
+          "Emotional Reflection": 5,
+          "Goal Setting": 5,
+          "Memory Documentation": 5,
+          "Self-Assessment": 5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+	"id": "skill-commands",
+	"name": "Skill Commands",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Skill-based AI assistant: user-defined Markdown files become Obsidian commands, executed through a schema-validated LLM pipeline.",
+	"author": "Kroderik",
+	"isDesktopOnly": true
+}
